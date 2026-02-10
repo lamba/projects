@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+	<title>CSV Chart Tool</title>
+	<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+	<script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.2/papaparse.min.js"></script>
+	<style>
+		body { font-family: Arial; margin: 20px; }
+		canvas { max-width: 800px; margin-top: 20px; }
+		select, input { margin: 10px 0; padding: 5px; }
+	</style>
+</head>
+<body>
+
+	<h2>CSV Chart Viewer</h2>
+	<input type="file" id="csvFile" accept=".csv" /><br/>
+
+	<label for="xSelect">X-Axis:</label>
+	<select id="xSelect"></select><br/>
+
+	<label for="ySelect">Y-Axis:</label>
+	<select id="ySelect"></select><br/>
+
+	<label for="rowRange">Rows to include:</label>
+	<input type="number" id="startRow" value="0" min="0" />
+	<input type="number" id="endRow" value="100" min="1" />
+
+	<button onclick="drawChart()">Draw Chart</button>
+
+	<canvas id="chartCanvas"></canvas>
+
+	<script>
+		let parsedData = [];
+		let headers = [];
+
+		document.getElementById('csvFile').addEventListener('change', function (e) {
+			const file = e.target.files[0];
+			if (!file) return;
+
+			Papa.parse(file, {
+				header: true,
+				dynamicTyping: true,
+				complete: function (results) {
+					parsedData = results.data.filter(row => Object.values(row).some(val => val !== null && val !== ''));
+					headers = results.meta.fields;
+					populateSelectors(headers);
+				}
+			});
+		});
+
+		function populateSelectors(headers) {
+			const xSelect = document.getElementById('xSelect');
+			const ySelect = document.getElementById('ySelect');
+			xSelect.innerHTML = '';
+			ySelect.innerHTML = '';
+			headers.forEach(h => {
+				xSelect.innerHTML += `<option value="${h}">${h}</option>`;
+				ySelect.innerHTML += `<option value="${h}">${h}</option>`;
+			});
+		}
+
+		function drawChart() {
+		  const xKey = document.getElementById('xSelect').value;
+		  const yKey = document.getElementById('ySelect').value;
+		  const start = parseInt(document.getElementById('startRow').value) || 0;
+		  const end = parseInt(document.getElementById('endRow').value) || parsedData.length;
+
+		  const filtered = parsedData.slice(start, end);
+
+		  const labels = filtered.map(row => row[xKey]);
+		  const values = filtered.map(row => row[yKey]);
+
+		  const ctx = document.getElementById('chartCanvas').getContext('2d');
+		  if (window.chartInstance) window.chartInstance.destroy();
+
+		  window.chartInstance = new Chart(ctx, {
+		    type: 'line',
+		    data: {
+		      labels: labels,
+		      datasets: [{
+		        label: `${yKey} vs ${xKey}`,
+		        data: values,
+		        borderColor: 'blue',
+		        fill: false,
+		        tension: 0.1
+		      }]
+		    },
+		    options: {
+		      responsive: true,
+		      plugins: {
+		        legend: { display: true }
+		      },
+		      scales: {
+		        x: { title: { display: true, text: xKey }},
+		        y: { title: { display: true, text: yKey }}
+		      }
+		    }
+		  });
+		}
+	</script>
+</body>
+</html>

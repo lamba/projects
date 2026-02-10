@@ -1,0 +1,16 @@
+# version of docker-compose to use
+version: '3'
+
+services:
+
+  lamba-docker-airflow:
+
+    image: lamba-docker-airflow:latest    
+
+    volumes:
+      - ./airflow:/opt/airflow
+
+    ports:
+      - "4545:8080"
+
+    command: airflow standalone

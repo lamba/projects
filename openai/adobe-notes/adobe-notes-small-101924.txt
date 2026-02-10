@@ -1,0 +1,1078 @@
+
+//=audience manager
+//=aam
+//=audience management
+//=audiences
+//=segments 
+	terminology
+		dmp - data management platform
+			aam is considered to be a dmp
+			it manages anonymous/unauthenticated user connections to programmatic advertising 
+		"types of data - 0p, 1p, 2p, 3p"
+			resources
+				https://www.linkedin.com/events/7250214592834932739/comments/
+			"zero party data"
+				user is heard, not watched
+				e.g. preferences
+				the user "provides their preferences explicitly" - the site could prompt them to confirm, 
+					are you interested in trail running shoes? (since they are browsing that page)
+					other examples, voice of the customer (voc), reviews, or any input directly provided by the customer 
+				can use natural language toolkit (nltk) to parse unstructured text like reviews - aka sentiment analysis
+					ML struggled but LLMs are able to work with text 
+					tokenizes words into sentiments  
+					ML is largely free because you're just paying for compute resources
+					LLMs charge by token cost 	
+					open source LLMs are bringing the cost down
+					so 0p data activation is likely to go up
+			"first party"
+				post registration, authentication
+				data owned by the client  
+					behavioral data via adobe analytics 
+						web sites
+						mobile apps 
+						ad or campaign impressions  
+				offline data from other systems, e.g. POS, CRM, sweeps, onboarded to aam  
+				the site "assumes" the user's preferences by their browsing behavior, 
+					since they are browsing the trail running shoes page, 
+					you must be interested (but the user could be lost, poking around to find tennis shoes)
+			"second party"
+				data from a partner - adobe, salesforce, tealium
+				somebody else's fp data, e.g. a partner (if you can use your hotel loyalty points to buy something at walmart, then walmart is a partner)
+			"third party - data co-op, identity"
+				data you can buy via aam audience marketplace  
+				identity spine?
+				A third-party data identity spine, also known as a "vendor identity graph", 
+					is a database that contains identifiers, signals, and attributes for consumers. 
+				These databases are created and managed by data providers, and are often used to build identity graphs. 
+				Some examples of companies that provide identity spines include: LiveRamp, Epsilon, Neustar, and Merkle. 
+				Identity spines can help companies better understand their customers by enriching their identity graphs. 
+				This can lead to improved customer experience, privacy, and compliance. 
+				Here are some ways that identity spines can be used: 
+					Content delivery
+						Publishers can use identity spines to better understand and engage with their audience, which can lead to more effective content delivery. 
+					CTV targeting
+						Advertisers can use identity spines to improve customer onboarding and household-level targeting. 
+					Deterministic matching
+						Identity spines can be used to link different identifiers to known individuals' PII. 
+						For example, a new work email can be linked to accounts and activity associated with an old email. 
+					Context switching
+						Identity graphs can establish relationships among different customers by gathering data about different users of the same device. 
+					The Future of Identity Spines...are owned by the Advertiser - Aqfer
+						How the Market Thinks About Identity Spines. When the term “Identity Spine” is used, most people across the industry immediately t...
+						Aqfer
+					Identity & Data Glossary of Terms - GrowthCode
+						By integrating and utilizing an identity spine, publishers can significantly enhance their capabilities in understanding and enga...
+
+GrowthCode
+CTV Targeting: How Deterministic Data Powers Campaigns
+Aug 8, 2024 — How does this integration benefit MNTN customers' CTV campaigns? MNTN advertisers can now leverage Deep Sync's determin...
+
+Deep Sync
+Show all
+
+			"after party"
+				data left behind
+				is that a thing?
+		"addressable audience"
+			a group of people that share certain characteristics or criteria that make them likely to engage with a specific advertisement. 
+			Addressable audiences are a key concept in advertising because they allow advertisers to create more relevant and impactful campaigns.	
+		signals  
+			key value pairs of attributes and values in the data type described above  
+			e.g. page name = homepage (from fp behavioral data)
+			e.g. age = 54 (from fp offline data from crm)
+			e.g. owns a business = yes (from 2nd/3rd party data)
+		trait  
+			a signal for a specific value/range that you want to filter into the segment, e.g. age > 54   
+			defined using a trait rule or trait expression
+			can create up to 2000 traits  
+		segments
+			collection of one or more traits 
+		activation  
+			sending segments/audiences to targeting platforms, aka destinations
+		data explorer 
+			allows for retroactive capture of traits to build segments using historical data  
+		user profile  
+			each user's traits and segments they qualify for are linked back to their profile (that's how users get included into a segment)
+		profile merge rules
+			can be defined, e.g. to treat two profile with the same email as a single profile
+			or if two anonymous users on different devices can be tied together via a device graph (usually 3rd party data), then a merge rule might be defined to treat them as a single user  
+		recency and frequency  
+			in addition to traits, recency and frequency can be used in segment builder to further qualify traits/visitors for inclusion in a segment   
+			recency cannot be used on 3rd party data
+		"destination"
+			any third-party system (ad server, demand side platform DSP, ad network, etc.) that you want to share data with. 
+		"Destination Builder" 
+			the tool you use to create and manage cookie, URL, or server-to-server destinations.
+			send information about segmented users to your data partner
+		"rfm" segmentation
+			recency, frequency, monetary
+			k-means clustering
+	audiences can be defined in aem, at, aa, aam, acc, acs, 
+		this leads to some confusion
+		in most cases the audiences defined in one place can be shared across other products via aam, marketing cloud ID service, and people core service 
+		heard on spp journey orchestration demo 102320 that all segments/audiences defined in any product can now be shared across all products in the adobe experience cloud 
+	audience manager uses dil.js (data integration library) 
+		implemented as an adobe launch extension
+	can create marketing cloud audiences from analysis workspace, for example 
+	segment data collected by one customer can be sold to other customers 
+	audiences in target 
+		saved audiences 
+		a new audience can be created during the activity creation workflow by clicking on the elipses in the audience box 
+		can also combined multiple audiences to create a new audience for the activity on the fly (not reusable)
+			criteria for combining include "and, or, exclude, exclude with conditions"
+		can also choose audiences for reporting on the activity 
+			used to filter activity reports by the specified audiences 
+		types 
+			pre-built audiences are the ootb at audiences
+				cannot be modified 
+			custom audiences
+				created by users 
+		audience criteria
+			site pages 
+				page they are currently on 
+				page they were previously on 
+				page on which they started their session 
+			time frame 
+			custom 
+				based on mbox parameters 
+			target library
+				pre-built expressions from target classic 
+		can control the percentage of the audience you want to target for a specific activity 
+	id sync via match providers/third party cookies  
+		resources  
+			https://www.pedromonjo.com/2017/04/id-sync.html
+			https://www.pedromonjo.com/2021/05/capturing-1st-party-data.html
+		background
+		1. each digital marketing solution maintains its own customer ID for each customer in the form of a cookie on its unique domain
+		2. but aam needs to send audiences to other products, like DSPs, using customer IDs the DSPs can understand
+		3. therefore aam/dmp maintains an "id sync table" with customer cookie ids for all of the third parties/DSPs (e.g. MediaMath) it needs to provide audiences to
+		4. this way, when aam provides audiences to MediaMath, for example, its a list of MM customer IDs/cookie IDs  
+		5. but since AAM and DSPs live on different sites/domains, they have different cookies and therefore different customer IDs/cookie IDs, which need to be mapped/synced to each other  
+		
+		the sync process is as follows
+		1. browser with aam js library/code loads  
+		2. aam sends a request to MediaMath
+			this request automatically includes the MediaMath cookie and MM customer ID  
+			the aam customer ID (uuid) is included as a query parameter
+		3. now the DSP has both the MediaMath ID and the AAM ID for the customer and can add them to its id sync table  
+		4. DSP/MediaMath sends a dummy 302 redirect response along with the MediaMath customer ID (dpuuid) as a query parameter
+		5. aam sends request to the aam servers (demdex.net) 
+			this request automatically includes the AAM cookie and AAM customer ID
+			the MediaMath customer ID is included as a query parameter
+		6. aam adds the 2 IDs to its own ID sync table
+		7. now AAM and the DSP/MediaMath both have the two customer IDs (one for AAM and the other for the DSP/MediaMath)
+		8. the AAM server sends a 200 response back to the browser
+	profile merge rules (pmr)  
+		you can configure the PMR to use “Last Authenticated Profile” or some other strategy  
+	rohan kapoor's blog post https://www.rohankapooronline.com/2020/04/overview-of-real-time-cdp.html 
+		aep  
+			api-first  
+		cdp  
+			consolidates known and anonymous
+			can activate segments for both known and anonymous
+			longer data retention than dmp/aam  
+			Data Usage Labeling and Enforcement (DULE) labels to mark identities or restrict how data will be activated based on GDPR and other privacy laws
+			destinations can receive data in 2 ways 
+				1. profile exports of known/pii data/1p segments, e.g. to esps  
+				2. segment exports of anonymous (or hashed pii?) data/2p/3p segments, e.g. to dsp (similar to how aam/dmp operates)
+		dmp/aam  
+			2nd and 3rd party data  
+			has 100+ destinations compared to only a few that cdp can send to in the anonymous category
+		questions
+			I was always under the impression that CDP was the "new" way to share 1p segments. 
+				I realize that AAM/DMP is for sharing 2p/3p segments but somehow thought that prior to the advent of CDP it was also used for sharing 1p segments.
+			To restate my quandary, did Adobe have a way to share 1p segments prior to CDP? 
+				Or were 1p segments managed in individual products only (e.g. AA, ACC, ACS)? 
+				If it's the latter, how were they shared across products? I had the impression that AAM was that "bridge" for sharing 1p segments prior to CDP.
+			This might sound like I'm asking about "old" technology, but just want to be sure to advise clients correctly about their options.
+		resources  
+			https://experienceleague.adobe.com/docs/audience-manager-learn/tutorials/other-integrations/integrating-with-rtcdp/rtcdp-1pd-ingestion-for-aam-users.html?lang=en
+				says "no pii allowed in aam, but is allowed in cdp"	
+				Audience Manager does accept records with PII data as long as that data is hashed or anonymized before being onboarded.
+				aam is not really a traditional dmp, it is a next-generation dmp, since it goes beyond just 2p/3p data and allows hashed 1p data  
+		Audience Manager Bulk Management tool, commonly referred to as “BAAAM.”
+			being used by 53  
+			it's an excel plugin that interacts with aam via the aam apis
+
+//=recommendation engines  
+	types
+		content based filtering  
+			based on product properties, e.g. description, rating tags, page type tags  
+			e.g. based on product properties amazon might recommend related products
+			convert properties into vectors  
+			then run similarity operations, e.g. cosine similarity
+				compares the angles of the vectors  
+				if you compare a product against itself, the vectors are the same and the angle between the vectors is zero  
+				cos(0) = 1  
+				so their cosine similarity is 1 (the maximum) 
+			bag of words - properties for a given product with occurrences per property 
+			bag of words model - a way of feature extraction from the properties -> results in a vector, which supports similarity operations
+			techniques for vectorization include "count vectorization"
+			can use the apache common math library in aem    
+			create a similarity matrix indicating the cosine similarity between each pair of products
+		collaborative filtering
+			based on user behavior properties
+			e.g. based on what users similar to the target user usually like  
+		hybrid  
+			uses both content-based and collaborative filtering
+			merges the results from each  
+	comparison with target  
+		target-based recommendation engine can only evaluate published pages, it cannot run on unpublished pages  
+		lucene recommendations are based on looking for products/pages with one or more tags shared with the product for which "you may also like" recommendations are being provided  
+
+//=redirects
+	set /content/my-app/jcr:content sling:resourceType to foundation/components/redirect 
+
+//=internationalization
+//=i18n
+//=localization
+//=l10n
+//=translations.com
+//=translations
+//=msm
+//=multi site management 
+	dictionary
+		used for static text, aka component strings, i.e. non-authorable strings in the component dialogs 
+		anything authorable should go through the regular translation workflow process that is used for translating page content 
+		the translation tool enables you to manage all dictionaries from one central location
+			http://localhost:4502/libs/cq/i18n/translator.html
+		aem supports 7 languages ootb, uses the dictionary defined here http://localhost:4502/libs/cq/i18n/translator.html 
+			adding an i18n node structure to your project creates a new dictionary for it and it shows up in the dropdown at the top left on the dictionaries page 
+				eg /apps/archetype13/i18n 
+				the node can be added closer to the root or closer to the leaf depending on the scope of the i18n functionality you wish to implement 
+			these strings are for translating the authoring/admin/dev ui in aem 
+			don't change the ootb translations, they can get over-written during upgrades
+			your app-specific dictionaries can be exported to xliff format for translation and imported back in 
+		dictionary strings under /libs should not be modified 
+			if your app needs to translate the same string, override/overlay it in your dictionary under /apps 
+		if strings are duplicated in 2 dictionary locations under /apps, there is no way to predict which one will be used 
+	i18n 
+		is the process of coding components to use resource bundles rather than hard-coded strings 
+	l10n 
+		the process of adding another language or locale to an already i18n enabled site 
+	language copy v live copy 
+		language copy is the translated language master that becomes the blueprint for livecopies 
+		e.g. the spanish page under the language master folder is the language copy or language master 
+	"translate component strings"?
+	examples of things NOT to translate might be annotations used by authors and reviewers during the review process 
+	rollout configurations
+		standard - requires explicit action to synch blueprint to the live copies 
+		rollout and synchronize are two sides of the same coin 
+			rollout is the action performed on the blueprint (rollout TO all livecopies)
+			synchronize is the action performed on the livecopy (synchronize FROM the the blueprint)
+	see the adobe adobe-consolidated pptx for some good info 
+	msm 
+		multi site manager
+		blueprint 
+			is the master site 
+		live copy 
+			is the clone of the blueprint 
+			it inherits changes made to the blueprint
+		language copy 
+			language master
+			similar to a live copy
+			the blueprint is the language master (usually english) and the language copy is locale specific
+		rollouts and rollout configurations
+			manage the syncing between blueprints  
+			can do manual or automated rollouts 
+			can be controlled via triggers (on modification, on publish, etc.), actions (update, copy, delete, etc.), and customized via apis 
+			a live copy can be associated with one or more rollouts and are applied in the following sequence (whichever is found first is applied)
+				page level rollout 
+				blueprint rollout 
+				default rollout 
+			stored under 
+				/etc/msm/rolloutconfigs 
+		structure (see https://www.youtube.com/watch?v=HVTsUtXUls4)
+			"language masters" (this is the blueprint, /apps/msm, tools > sites > blueprints > create > select language master as content of blueprint)  
+				this need not be the blueprint, but is by convention
+				the blueprint path is defined in tools > sites > blueprints > properties > source path
+				> en ("language copy")
+				> es 
+				> fr 
+					blueprint pages should have 
+						properties > blueprint tab > current live copies: showing a list of pages participating in the live copy process
+						edit > rollout page > list of participating live copies to select (select one or more)
+						language masters > create > language copy (whenever new blueprints are created and you want to create language copies)
+			> us 
+				> en ("live copy" of language copy en, sites > create > site > choose blueprint (language masters) > choose languages > choose pages)
+				> es (live copy of language copy es)
+					live copy pages should have 
+						properties > live copy tab > source: shows location of blueprint/master
+						properties > live copy tab > live copy inheritance checkbox: that is checked for it to be part of the live copy process
+						properties > live copy tab >
+							detach - permanently remove this page from the live copy process
+							suspend - temporarily remove this page from the live copy process
+							synchronize - keep your changes and overlay blueprint/language copy changes
+							reset - overwrite your changes with the blueprint/language copy
+		latest best practice is 
+			country_language, e.g. us/en
+		translations
+			1. language masters > english > highlight (don't select) > create > language copy > add pages > translation settings > default configuration > microsoft trial license will be auto-selected >
+				select target languages > create/add to existing translation project 
+			2. projects > your project > start, complete 
+			3. site > ...
+			4. you will notice that custom components have not been translated
+			5. tools > general > translation configuration > select /content > edit > add component > add path (excluding /apps) > add component properties to be translated 
+				or manually edit /conf/global/translation/rules/translation_rules.xml
+				for multifield properties, add the child properties
+	key upfront decisions and questions
+		hierarchy 
+			en/us
+				language first
+				lot of shared content across all en sites regardless of geo
+				language first is better for most sites, e.g. product catalogs, adobe.com  
+			us/en
+				geo first
+				better for governmental sites, e.g. un, who,  
+		governance 
+			push 
+				centralized control, easier to manage, more upfront consultation 
+				uses blueprints
+				create > sites 
+				managed via the blueprint control center 
+					classic home > tools > msm control center
+			pull 
+				de-centralized control, more overhead
+				uses regular pages 
+				create > livecopy 
+			both have pros/cons
+		rules around blueprints and live copies 
+			use the aem feature
+		do dialogs also need to be internationalized
+			where are the authors located
+		using core components or foundation components
+			core easier to localize
+		how will locale discovery happen 
+			anonymous users
+				contexthub
+			authenticated users 
+				which attribute 
+				integration with salesforce
+	basic rules
+		have to localize everything
+			nav, header, footer (xf), 
+			nav has to adjust based on localized content 
+		structure 
+			single page as root of web site 
+			each child page is root of a language copy 
+				the name of the child page is the language code or country code 
+	authoring 
+		edit > live copy status 
+			all components with a green frame are inherited from the blueprint 
+			purple frame implies inhertance has been broken 
+		inhertance
+			works for content as well as page properties
+	workflows
+		aem translation workflows can handle both manual and automated translations 
+		if aem detects that a language copy doesn't have pages, it assumes it to be an initial translation as opposed to a translation update
+		launches are used for updates and enable you to review the translations prior to committing them to the language copy 
+	translation vendors/products
+		translations.com 
+		microsoft
+		lionbridge
+		smartling 
+	translations.com 
+		one of adobe marketing cloud's longest tenure partners, since 2009
+		tridion/sdl was main cq competition 
+		coca-cola ($5m/yr), vw, kellogs, ford, 
+		integrates with sites, dam, campaign
+		machine translation for chat 
+		multi-lingual call centers 
+		global link 
+			in-context review (aka integrated?, as opposed to proxy)
+			gl connect, gl connect plus (non-standard languages and structure, granular control of synchronnization, translation memory updating tools)
+			connect plus by-passes translation api for sites that are non-standard and not following aem best practices 
+		api usually only worked effectively when msm and best practices are not used consistently 
+		key competitors - lionbridge (clay tablet is their middle layer for managing the translation workflow, was used by illumina, not as relevant with aem's new translation api), sdl 
+		free sandbox available 
+		largest translations integration with adobe, oldest since day.com 
+		dominos 
+			had different translators doing translations for their web, app, and ads resulting in inconsistencies
+		key product is globallink 
+			have ai/ml based translations 
+			but globallink is a way to integrate manual translations across channels into a single system 
+		integrates with aem, target, campaign, marketo, magento 
+		hyper-localization, hyper-personalization 
+		mam - media asset manager 
+		integrated v proxy 
+			integrated 
+				via connectors 
+			proxy 
+				most simple analogy is google translate 
+				onelink 
+				some clients use in a hybrid model with integrated 
+				common with reservations engine 
+				cheaper option for clients stepping into translations 
+				simpler for clients who don't have resources to bring 
+				spider the site, generate translations, redirect user to translated site 
+				have a version that's entirely browser-based, no redirects 
+				1500-2000 of the 5000 globallink clients use proxy in addition 
+				is fast to setup and get going, some seo issues 
+				ideal to have translated content live in aem 
+				good stepping stone to integrated 
+				in quebec sites have 3 months to make sure english site is available in french or $5000 fine 
+				stop gap 
+				sits between the user and the english site and translates the english page to the user's language on-the-fly 
+				resources 
+					https://www.lionbridge.com/blog/translation-localization/the-future-of-language-technology-the-benefits-and-dangers-of-translation-proxy
+		marriott use case 
+			5000 hotels, 
+			allow each property to author their own content, 
+			creates translation cost if de-centralized, 
+			so went to mix of centralized core and de-centralized offers, heroes 
+			built up translation memory can be reused rather than re-translating 
+		url options 
+			domain routing 
+				blah.en/products/...
+			url routing (aka ?)
+				blah.com/en/products/...
+
+//=headless
+	resources 
+		see webinar by stacey cook 030421 Deliver rich omni-channel experiences with AEM’s headless capabilities
+		see 2 part webinar by Sean Steimer "Headless & Omnichannel Content Management Introduction" 040821 https://seminars.adobeconnect.com/pji0im0q47eg/?launcher=false
+			second part 041521  
+			day 1 https://seminars.adobeconnect.com/pji0im0q47eg/
+
+	overview 
+		headless is not a thing, the better question is what you want the head to be 
+	competitors - crownpeak, contentstack 
+		headless 2.0 tries to address the marketer's need to not want to get into the IT queue to make presentation changes 
+			giving authors the ability to drag and drop content blocks/fragments onto the page 
+			doesn't seem very different from aem 
+	storyblok
+		built on top of next.js/nextjs, react, jamstack, and headless cms 
+		see presentation by samuel snopko at the next.js conference 102720 
+		another similar tool is tinacms 
+	adobe headless capabilities and enhancements including graphql (mathias siegel, )
+		opposite of traditional/headon 
+		power shifting from marketing to IT 
+		need to make sure marketing concerns (authoring) get proper voice 
+		graphql api expected to release by feb 2021 
+			filter expressions
+			narrow by locale 
+			image references 
+			document properties 
+			output is json 
+			for now anonymous, authentication is coming 	
+			only supports CF models for now, not exporter models (i.e. models created via the sling model exporter framework)
+			does not support mutations (variations?) for now 
+			does not use querybuilder or require indexes to be created 
+			cached using fastly cdn if using GET (coming soon, currently only supports POST)
+			graphql engine is tightly coupled with aem and cannot be combined with querying of other non-aem sources 
+			aemaacs only currently, cloud/onprem coming later around q3/q4 2021 (aemaacs can be deployed onprem)
+			graphql schema can be viewed in crx/de and exported as a package 
+		can export as rich text, plain text, html, json, markup 
+	persisted queries 
+	graphiql (pronounced graphiql)
+		only for aemaacs, will be released soon for aem 6.5  
+		graphql ide built right into aem (separate package)
+		auto-completion  
+		auto-generates schema  
+		github sample project  
+			https://experienceleague.adobe.com/docs/experience-manager-learn/getting-started-with-aem-headless/graphql/overview.html
+	roadmap  
+		mutations/crud not supported (have to use aem rest api)
+
+//=aem communities
+//=communities 
+	supporting existing customers using communities, but not selling it to new customers
+	supporting this functionality via partnering with khoros who acquired jive, lithium 
+
+//=filevault vlt 
+//=repo  
+	faster alternative is repo 
+		https://github.com/Adobe-Marketing-Cloud/tools/tree/master/repo
+	but to run vlt instead, 
+		You don't need to add vlt to the path. If you're on Mac/Linux, just go to where you unzipped the downloaded zip from package share.
+		For example
+		cd .../vault-cli-2.4.40/bin
+		Then type the following
+		./vlt --help
+		If you see the following or similar, you're in business.
+		Jcr File Vault [version 2.4.40] Copyright 2011 by Adobe Systems Incorporated
+	used this command to pull the jcr for archetype13 
+		~/Downloads/vault-cli-2.4.40/bin
+		./vlt --credentials admin:admin -v export http://localhost:4502/crx /apps/archetype13 .
+ 	the extracted content and configuration is placed here 
+		~/Downloads/vault-cli-2.4.40/bin/jcr_root
+	an aem package is just a zipped up version of the same
+
+//=workfront 
+	resources
+		"8/16/23 - Adobe Workfront: Grow Track: Closing & Gold Nugget Takeaways"
+			https://web.cvent.com/hub/events/30bd17ad-ed8b-4513-8c37-4b0af51ecde0/sessions/61737ddf-4abd-43e6-95d8-7254de11995c
+	licensing  
+		per user  
+		levels  
+			team  
+			pro  
+			business  
+			enterprise  
+		no free plans or free trials  
+	System Admin Essentials: Using Workfront for Training & Enablement webinar 111523
+		"onboarding"
+			can use fusion to send welcome email
+			jumpseat guides
+			chain guides together
+			pathway users to add pic, email, phone, etc.
+		genstudio
+	"custom forms"
+		setup > custom forms > new custom form > select object type (project, task, issue, portfolio, document, expense, program, user, company, iteration)
+			add a field (text, paragraph, data, dropdown, calculated, radio button, etc., or select from "field library" of fields created for other custom forms)
+				field types: 
+					single line text (text, currency, or number), paragraph text, text with formatting, dropdown, typeahead, calculated, date, checkbox, radio button, descriptive text, section break  
+				field settings
+			add logic
+				skip logic
+					skip to section to form depending on user selection in radio button
+				display logic
+					display field/section on form depending on user selection in radio button
+		to attach a custom form to an object (e.g. project)
+			projects > select a project > project details > add custom form  
+		can report on any custom form fields or add them to project views 
+	"reports"
+		key elements
+			filters - restrict rows
+			views - select columns
+			groupings - organizes the rows (sorting, categorizing)
+		licensing requirements
+			standard
+			light
+			contributor
+		custom calendars
+		custom dashboards
+	"integrations"
+		ootb built-in integrations/plugins
+			cc, box, dropbox, g suite, google drive, jira, microsoft calendars, microsoft onedrive, outlook, teams, salesforce, slack, webdam, fusion (requires an additional license), 
+		native options
+			rest api
+			outh2
+		"fusion" (requires the Work Automation and Integration license)
+			overview
+				a more visual way of integrating and not as technical as using the wf rest api
+			concepts
+				scenario - workflow, series of steps (modules - create, delete, update, search)
+				app (aka add-in) - ootb fusion connector (sf, google drive, etc.), iterator, aggregator
+					may need to be installed and require the appropriate license (e.g. teams requires the work or plan license, and of course the teams license)
+					available apps include cc, jira, aem assets, g suite, outlook, teams, sf, slack, proof, proofhq, anaplan, 
+				universal connectors - http, event subscription api, soap, smtp, ftp, sftp - to be used when there isn't an ootb app for the target system
+	"overview"
+		platforms: windows, mac, linux, ios, android  
+		integrates with: slack, teams, outlook, adobe creative cloud, box, google drive, 
+		features  
+			resource management
+				i.e. capital management or managing people (bandwidth etc)
+			project management
+			queue management
+				for managing request queues, typically unrelated to a project (therefore not managed under a specific project)
+					a project that only contains requests is called a request queue
+					best practice is to have a single project for all requests, or a project per request type  
+						check the "publish as request queue" box to turn the project into a request queue 
+						set project status to "current" (live)
+						request types during queue setup are a bit different (ugh)
+							bug, change order, issue (default), request  
+					request = issue  
+				demand management
+				example requests - bug report, asset request, manual update to reflect branding changes, client request for project status, pto, business cards, computer repair, training request, 
+					office supplies, 
+					see screenshot for list of official request types  
+				routing rules - automatic assignment of requests to team, roles/project, users
+					otherwise requests must be assigned manually  
+				queue topics - basically request type or subtype  
+				topic groups - for grouping queue topics, in case there's a large list of queue topics 
+				auto-assign requests to people or teams  
+		competitors
+			wrike  
+			asana  
+			clickup  
+			monday  
+			jira  
+			agility  
+			rally  
+			any agile storyboard type product (but it won't have the adobe creative cloud or adobe experience cloud integrations)
+	workflow  
+		creative brief > 
+		creative production manager > 
+		convert request to project > 
+		creative director > 
+		assign designer > 
+		digital marketing manager reviews design proof > 
+		approve > 
+		send design to vendor for publishing 
+	"aem connector"
+		Collaborate and manage creative content by linking AEM assets and folders to projects, tasks, issues, and requests in Workfront.
+		Integrate with the AEM Digital Asset Management (DAM) repository, allowing you to use Workfront to manage and share digital assets stored in the DAM.
+		Combine and apply metadata from both applications to an asset.
+		View an all-inclusive communication stream for an asset. 
+		Updates and comments made to an asset either in Workfront or AEM Assets are synchronized to the other application, establishing a comprehensive history of communications made to the asset.
+	"connector pre-requisites"
+		AEM Assets installed and configured, version 6.0 or later
+		enhanced connector has a lot of additional capabilities relative to the legacy connector (supports on prem and cloud)
+			is free, but requires ACS or certified partner to implement
+	The AEM Externalizer allows AEM to pass URLs in a format that can be used in Workfront. 
+		If not properly configured, Workfront cannot make calls to the AEM API, and the URLs linking AEM documents in Workfront will not work.
+	workfront aem integration webinar 052021
+		marc buchanan  
+		goals  
+		roadmap/plan  
+		requests/tickets/briefs  
+		link from google drive, aem, sharepoint, box,  
+			searchable metadata  
+			folder path auto-prompting  
+		workfront fusion  
+			integration platform  
+			no code  
+			field mappings to integrate with other adobe products like campaign
+		alerts  
+			integration with teams, slack, etc.  
+		templates  
+			process blueprints for common projects
+		reassign work across resources/people  
+		creative cloud plugin  
+			for workfront integration 
+			view assigned tasks  
+			comment  
+			upload  
+			approvals  
+			can do most activities without ever leaving creative cloud
+		aem integration
+			asset metadata like approver, etc. flows from workfront to aem and shows up in the workfront tab in aem assets  
+			asset versions usually live in workfront and final version goes to aem  
+		reports  
+			asset creation speed  
+		should renditions still be created in aem?
+			existing implementation - keeping using aem  
+			new aem implementation - can do in workfront
+		workflow  
+			workfront has more powerful workflows
+			aem has approval flows
+		wip assets  
+			ideally in workfront  
+		will aem projects go away?
+			not for now  
+	"integration options"
+		native integrations
+			splunk, sharepoint, 
+			free, pre-built, easy to configure, not extensible 
+			1. productivity
+				google drive, jira, sf, teams, creative cloud, slack, outlook, 
+			2. document integrations
+				adobe, box, google drive, dropbox, 
+			typically involves user interaction in wf or the integrated app
+		custom
+			develop to the wf api
+		fusion 
+			low/no code
+			for business process people to be able to build integrations
+			can connect to any system with an api
+				e.g. marketo, data stores, http, pdf services, servicenow
+			connectors
+				100+ standard connectors
+				adobe acrobat sign, adobe pdf services, marketo, frame.io, aem assets, adobe target, adobe cc libraries, adobe campaign classic, adobe journey optimizer, 
+				on-prem jira connector was deprecated 
+				aem connector provides a couple of aem workflows that are not part of the native integration (ok for on-prem but aemaacs should use native)
+			or use universal connector to build custom integration
+			typically involves no user interaction and runs in the background
+	"licensing"
+		$20k/year for up to 3 integrations
+	"workfront skills exchange" 081524
+		resource planner v workload balancer
+
+
+//=publishing 
+//=deployment
+//=publish farm
+	quick publish is only available to those with that permission, skips workflows 
+	remaining users must publish via workflows, e.g. "request for activation" (business review, technical review)
+		or can use the "manage publication" feature which triggers the workflow with more control options, e.g. give the workflow a name 
+	also publishes referenced assets 
+	use move, rather than copy and delete, so that references can be adjusted 
+	deletion 
+		better to use "request for deletion" workflow, so that admin can check and handle references to the asset/page 
+	versioning 
+		a page version is created every time it is published 
+		can also create a version on demand 
+		can compare 2 versions of the same page 
+		can restore a version to make it the current version 
+	start 
+		used a copy of the author startup folder minus crx-quickstart folder and used the following commmand 
+		java -Xmx1536m -jar AEM_6.5_Quickstart.jar -p 4503 -Dsling.run.modes=publish,prod,us
+	target 
+		had not focussed on publish much recently but had to in order to make progress on the target poc and personalize using vec 
+	archetype24
+		published
+		pages were showing blank (missing rendering component?)
+		the key is to install all of the package dependencies that were installed on author 
+			6.5.7
+			core components
+			look under author package manager for any deltas 
+			error, this tree does not exist, implies not logged in as admin 
+		activation 
+			needed when first publishing a full site? 
+			tools > deployment > replication > activate tree 
+			don't need this? publishing pages with children automatically also pushes dependencies?
+		better solution is to take the package generated by the maven build 
+			you can search for it on the author package manager, and install it on publish 
+			the "all" package includes ui.config, ui.content, ui.apps, core, 
+		error, Identifier com.adobe.cq.wcm.core.components.models.Page cannot be correctly instantiated by the Use API
+		now publish the site again 
+			sites > select the project > manage publication > add all children 
+		everything works now 
+	need separate ims configuration 
+		for each product (launch, target, etc) because ims accounts are product specific 
+		cannot be shared/published from author 
+	launch configuration
+		need a separate launch configuration for publish because launch has to embed the code in the pages?
+			no. the author configuration can be "published" to publish 
+		to find embed in page, search for "adobedtm"
+			why is view source not working on publish?
+			had to go to chrome dev tools > sources > command-p 
+			it is using the production embed 
+			how to point it to the staging embed?
+	go to root of project > properties > advanced > cloud configuration
+		set it to the legacy cloud target configuration you set up 
+		but this is for target classic only 
+	"publish farm"
+		When the deployment chosen is a publish farm, then one AEM publish instance must be identified as the primary publisher for activities which should not occur on all instances, 
+		such as features that rely on notifications or Adobe Analytics
+
+//=performance 
+//=aem performance
+//=scalability
+	resources 
+		web.dev 
+		https://cqdump.joerghoh.de/
+	metrics (web vitals)
+		lcp (loading) - largest contentful paint 
+			biggest chunk of content (e.g. hero image) should pop up first and within 2.5 seconds 
+			most meaningful content should load first 
+		fid (interactivity) - first input delay 
+			should become responsive within 100 ms 
+			no synchronous blocks 
+		cls (visual stability) - cumulative layout shift 
+			no jerkiness in rendering 
+			minimize unexpected layout shifts 
+			can result from having too many cf/xf on a single page 
+			load fonts first, then content (loading fonts first helps with page load time, but hurts cls)
+			include image sizes in html, not in css 
+	attempt to measure as part of ci/cd pipeline via chrome plugin for example
+	tools 
+		chrome dev tools 
+		https://developers.google.com/speed/pagespeed/insights/
+		web vitals chrome plugin 
+		https://developers.google.com/web/tools/chrome-user-experience-report (need google account and google cloud project - free 90-day trial, no automatic upgrade)
+	tips 
+		remove as much jquery as possible 
+		jenkins can fail build if page load time is greater than a certain amount 
+		lighthouse gap - doesn't have spa metric, i.e. that first page may take longer to load 
+		aem provides component loading times 
+		include web vitals js libs in aem clientlibs 
+		most seo advice is snake oil 
+	"tactics"
+		resource hints 
+			dns pre-fetch
+			link pre-fetch
+			pre-connect 
+		http/3 or http3
+	"mobile network speeds"
+		5g
+		4g/lte 
+		3g 
+		2g 
+	"web browsing steps" 
+		each requires a round trip = 62 ms minimum at the speed of light with zero latency
+		1. dns 
+		2. tcp 
+		3. tls/ssl 
+		pre-connect takes care of steps 1-3 
+	compression 
+		gzip 
+		cdn renditions - e.g. akamai image manager, akamai video manager 
+	"performance budgets"
+		use lightwallet to create lighthouse performance budgets as a json file 
+		https://web.dev/use-lighthouse-for-performance-budgets/
+	"troubleshooting"
+		jcr query tuning/indexes
+		review recent requests to identify slow components
+			https://cqdump.joerghoh.de/2021/11/01/understanding-aem-request-processing-using-the-osgi-recent-request-console/
+		threaddumps
+		monitor repository access
+			https://cqdump.joerghoh.de/2023/11/09/identify-repository-access/
+	"log aggregation"
+		helps with identifying anomalies
+	"load balancing"
+		resources
+			https://medium.com/@angadi.saa/aem-configure-nginx-as-a-load-balancer-for-two-aem-dispatchers-on-rhel9-7c3ab97ff841
+		nginx has several load balancing algorithms so that it can sit in front of 2 or more load balancers
+		need to better understand whether those would be/or need to be sticky sessions
+			apparently, yes, and nginx can handle that 
+			apache can also provide but nginx is a lighter weight option 
+
+//=html5
+	lesser known but very useful features 
+		resource hints
+			pre-connect 
+			dns-pre-fetch
+				for resources that might be needed later, e.g. auto-completion data 
+				can specify in addition to pre-connect for browsers that support dns-pre-fetch but not pre-connect 			
+			link pre-fetch
+			preload 
+		download attribute 
+		regex for input validation 
+		datalist element 
+
+//=authentication 
+//=users
+//=groups
+//=permissions 
+//=acls
+//=aces
+//=authorizables
+//=saml
+//=ldap
+//=security
+//=sso 
+//=oauth
+	"concepts"
+		users
+			aem ships with some built-in users, e.g. admin, author, anonymous
+			options to create:
+				1. crx explorer (manual)
+				2. acs commons (heavy solution, not fully supported by cs yet)
+				3. repo init 
+					completely supported in AEMaaCS
+					resources
+						https://www.youtube.com/watch?v=-wDcSk2R2fU
+					the sling.repoinit.parser bundle parses the statements in the repoinit configuration file (can execute as a file at start up or add via admin console)
+						/apps/<project-name>/org.apache.sling.jcr.repoinit.RepositoryInitializer-<project-name>.config
+						example commands
+							create service user
+								set ACL
+								allow jcr:read,rep:write on <path>
+								end
+							create group <group-name> with path <path-name>
+							create user with path <path-name> with password <password>
+								add <user-name> to group <group-name>
+							create path <path-name>(<node-type>)<sub-node>(<sub-node-type>)
+								(creates a jcr node)
+								set properties on <path-name>
+								set sling:ResourceType(String) to <resource-type>
+								set cq:template(String) to <template-name>
+								set jcr:title(String) to <title-name>
+								end
+						the results can be validated on localhost:4502/useradmin 
+							(where the same could be configured using the ui but is not recommended since it would have to be repeated manually for each environment)
+					the sling.jcr.repoinit bundle makes the jcr changes per the configuration file
+		groups
+			aem ships with some built-in groups, e.g. administrators, content-authors, contributor, dam-users, everyone, tag-administrators, user-administrators, workflow-editors, workflow-users
+			groups of users who inherit the same permissions
+	ways to authenticate in aem
+		aem native methods
+			1. basic
+			2. token
+			3. forms
+		non-aem methods
+			1. ldap
+			2. sso
+			3. saml
+			4. oauth
+			5. openid
+	3 key ways to "authenticate" users in AEM.
+		1. Using AEM users/groups (non-sso)
+		2. Using SSO (internal user or employee sso)
+		3. Using social login (external user sso)
+		a high-level overview of the options.
+			https://docs.adobe.com/content/help/en/experience-manager-learn/foundation/authentication/authentication-support-article-understand.html
+		#3 essentially involves OAuth. read more about it here.
+			https://helpx.adobe.com/experience-manager/6-3/communities/using/social-login.html
+	"oauth"
+		resources 
+			https://www.youtube.com/watch?v=CWiwpvpCrro
+		originally designed for authorization, e.g. shutterfly.com (client) requesting access to user's (resource owner) photos on google drive (resource, resource server, and authorization server)
+			aka access delegation 
+			ie let another service access the resource on your behalf with specific limited authorization required to perform a specific job 
+		more commonly used for authentication, e.g. login to expedia with fb 
+			aka authentication delegation 
+			when oauth is used in this context, it is called OpenID Connect 
+			in this case the authorization server issues not an access token, but an id token (usually jwt)
+		in this case, the "auth" stands for authorization, not authentication
+			not the authorization of a person, but to authorize another service to have a certain level of access 
+		Think of OAuth 2 as the web version of a valet key/or hotel room key. 
+			the valet key doesn't give the valet full access to the car (e.g. glove box, trunk), but only to start and stop the car. 
+		It is an HTTP-based security protocol
+		Allows users of a service (e.g. facebook) to enable applications (e.g. expedia.com) to use that service on the user's behalf without handing over full control. 
+		And OAuth is used everywhere, from Facebook and Google, to startups and cloud services.
+		3 key components 
+			0. user/resource owner 
+			1. client (e.g. expedia.com)
+				basically a login screen/modal window, with a list of requested permissions
+				managed by authorization server (e.g. fb) and rendered via resource server (e.g. expedia)
+				borrows the user's fb id/password via a client login widget and passes them on to the authorization server 
+				authorization server sends a jwt token (authorization token, followed by access token, or access token straight-away) back to the client for future access 
+				the token contains the user id (typically email) which the client can use to simulate a login session for the user without itself authenticating the user 
+					this user id returned by the resourcer server is used to build the user profile (since the user hasn't actually created an account with the client)
+			2. authorization server (e.g. facebook.com, twitter, google, github, etc.), aka identity provider 
+				need to create an app to register desire to use fb for oauth
+				developers.facebook.com 
+				go to myapps to create app (say "test-app") to register with fb 
+				retrieve app id and secret and use them as client id and client secret on the client 
+				when you try to login, the client will display a modal window saying "test-app will receive your name and profile picture"
+				and it will display a button saying "continue as user-name" or "authorize test-app", where user-name is the user's user name on fb 
+				which a way of saying that your fb profile info will be shared with test-app (and therefore with the client) 
+			3. protected resource server (e.g. facebook.com)
+		issues 
+			how long should the client hold on to a token from fb and allow the user to stay logged in before it re-authenticates? 
+				perhaps no different from the "keep me logged in" or "remember me" functionality for a normal login 
+		other related concepts 
+			tokens or bearer tokens 
+			dynamic client registration 
+			openid connect 
+			user-managed access 
+			jose, introspection, revocation, registration 
+			protecting and accessing rest apis  
+		another example hootsuite updating your status on fb 
+			client - hootsuite 
+			resource owner - you 
+			resource server - fb 
+			authorization server - fb 
+	"jwt" 
+		https://medium.com/dev-bits/a-guide-for-adding-jwt-token-based-authentication-to-your-single-page-nodejs-applications-c403f7cf04f4
+		jwt - json web token
+		supports stateless api calls
+		type of token-based authentication
+		alternative to using cookies and sessions
+		based on industry standard rfc 7519
+		popular with microservices
+		steps
+			A client sends username/password combination to the server
+			The server validates the authentication
+			If authentication is successful, the server creates a JWT token else establishes an error response
+			On successful authentication, the client gets JWT token in the response body
+			Client stores that token in local storage or session storage
+			From next time, the client for making any request supplies the JWT token in request headers like this
+				Authorization: Bearer <jwt_token>
+			Server upon receiving the JWT validates it and sends the successful response else error
+		NPM library called jsonwebtoken is frequently used
+	"users"
+		user types
+			aem user 
+				regular user who can login to aem and create/edit/approve pages 
+				has a password
+			system user (aka service user?)
+				for program access to the jcr etc
+				has no password
+				replaces the the loginadministrative functionality from the past 
+				can be done via admin tools in crx or programatically
+				must be registered using "Apache Sling Service User Mapper Service" in the context of a specific service 
+		crx explorer > user admin > create system user 
+			during development, the developer is an authenticated user and therefore many backend resource resolution calls just work 
+			however, on publish, the end-user is often not authenticated and therefore "system users" are used to carry out the tasks at hand 
+			system users have permissions tied to specific osgi bundles 
+		home > tools > security > users, groups, permissions
+		"create" and "delete" on jcr:content nodes will be disallowed if a user doesn't have the corresponding "modify" rights, since operations on jcr:content nodes are viewed as content modification 
+		the way "ACLs" are applied takes into the account the ACLs at each node in the hierarchy as well as ACLs in each group the user belongs to
+		it's important to have a good understanding of the ootb user groups 
+			https://helpx.adobe.com/experience-manager/6-3/sites/administering/using/security.html
+		impersonation
+			if user-B is impersonating user-A all events and log entries and audit entries will look as if they were performed by user-A personally
+			pages can not be unlocked by impersonating the user who locked the page
+			to stop impersonation, click on user avatar (top right) and click "revert to self" 
+		best practices 
+			use groups 
+			avoid using deny 
+			update the Default Users and Groups immediately after installation to help prevent any security issues
+		ACLs can be dynamically modified during workflow execution to give the workflow users the appropriate rights temporarily only while the workflow and active 
+		user admin, manage users, managing users  
+			classic: http://localhost:7000/useradmin
+			touch: http://localhost:7000/libs/granite/security/content/useradmin.html
+	"saml integration"
+		1. tools > security > trust store > create trust store 
+		2. manage trust store > add certificate (from idp) 
+		3. tools > security > users > authentication service (user) > create key store 
+		4. if using encryption, manage key store > upload private key 
+		5. osgi web console > saml authentication handler > + (add) > paste idp certificate alias from step 2. 
+			also add service provider entity id (url)
+	"saml concepts"
+		main use case is with multi-tenant saas product 
+		idp can be microsoft active directory, okta, etc. 
+		requires ssl 1.1 or above 
+		very similar to the ws-fed protocol, but older 
+		ws-fed is supported by ibm, microsoft
+		saml is supported by CA, Ping Identity
+		redirects for web applications
+			if the token is expired the application redirects the user to the identity provider (IDP or IdP) for re-authentication
+			IdP issue a new token 
+			user is redirected back to the application
+			application validates token and allows access to the user 
+			application stores the token in the session cookie for the user's browser 
+	"ws-fed"
+		considered less complex and less secure than saml 
+	"syncing permissions across environments"
+		note that there's a difference between syncing users and user groups and syncing ACLs (i.e. the actual permissions those users and groups have)
+		authorizables, users, groups
+			https://adobe-consulting-services.github.io/acs-aem-commons/features/packagers/authorizable-packager/index.html
+			http://localhost:4502/miscadmin > tools (/etc) > packages > ACLs > new... > new page... > select template > authorizable packager
+		ACLs
+			https://adobe-consulting-services.github.io/acs-aem-commons/features/packagers/acl-packager/index.html
+			http://localhost:4502/miscadmin > tools (/etc) > packages > ACLs > new... > new page... > select template > ACL packager
+	"authorizables"
+		common term used in aem to represent users and groups, i.e. entities that permissions can be be granted to
+	"tools"
+		apache directory studio 
+	"groups"
+		seems a bit non-intuitive, but if group A (abc-users) is inheriting from group B (ootb, e.g. workflow-users), then group A should be made a member of group B
+		it makes sense that abc-users would then also become workflow-users
+	"user management in marketing cloud"
+		target (may apply to other products as well)
+			a new user is added by inviting the user (by entering their email and adding them as a user) and the new user accepting the invitation
+			new users have the "observer" rights 
+			only a marketing cloud admin can modify these rights 
+			changing a user's rights from "observer" to "editor" was not working in the "default workspace" product profile 
+			so created a new profile and was able to make a user an editor 
+		aem  
+			resources
+				https://www.theaemmaven.com/post/system-users-in-aem-6-5-and-aemaacs
+			tools
+				crxde, requires package creation and management, clunky
+				https://github.com/Netcentric/accesscontroltool
+				https://adobe-consulting-services.github.io/acs-aem-commons/features/ensure-service-users/index.html
+				sling repoinit
+
+//=authoring
+	edit mode is for interacting with components, so need to be in preview mode to interact with pages, eg navigation 
+		is that true, it seems preview mode does allow navigation 
+
+//=components
+	3 types 
+		"structure": components which are responsible for rendering the skeleton or the outermost part of the page/template are placed in the "structure" folder 
+		"content": where as components which render only parts of the page, and are usually one authors drag onto the page and interact with via dialogs, are placed in "content" folder
+		"form": 
+		this is just a best practice recommendation from adobe, you can maintain folders with custom names as well
+		in older versions of AEM, components in structure folder were placed in "page" folder and were called "page components"
+	high-level flow of how structure and content components integrate in a page
+		to create a page in AEM, you first select a "template"
+		a template is first created in /conf folder
+		templates are usually backed up by a structure/page component to render the initial view, ie sling:resourceType of the template points to a structure component
+		common structure components include header, footer, body which usually contain container components like "parsys" or "responsivegrid"
+		a page is then created using the template created above and the content author uses "functional components" (components in content) to design the page
+		in other words, authors drag and drop functional/content components on to the page 
+	remember: pages are also components (eg /apps/archetype13/components/structure/page)
+	follow 3 "hierarchies" 
+		resourceType
+			the inherited/overlay version takes precedence at every level, eg if a script in the parent references another script the child version of the script will take precedence  
+			the only exception is the "default rendering script" 
+				so if child.html (entry script) is not found then parent.html will be used 
+				this is as opposed to looking for child.html in the parent node 
+		container - configuration settings, eg responsivegrid via cq:editConfig and cq:childEditConfig 
+		include - imposed and runtime 
+	ootb components fall into 2 main categories
+		foundation - legacy
+		wcm/core - modern
+	the "entry script" for a component will typically share the name of the component, so a page component might have many scripts under it but the entry script is likely to be page.html 
+
+//=overlays and sling resource mergers
+	in crxde, right click on the the node/functionality you want to overlay, then select the "overlay node..." option 
+	eg to change the main aem navigation that you see here: http://localhost:4502/aem/start.html
+		you would overlay/extend the nodes here: /libs/cq/core/content/nav 
+

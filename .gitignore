@@ -1,0 +1,323 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Secrets / env (be conservative)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*secret*
+*credential*
+*token*
+*apikey*
+*api_key*
+
+# Node / web
+node_modules/
+bower_components/
+dist/
+build/
+.next/
+out/
+.cache/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+
+# Java / Maven / Gradle
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+
+# AEM runtime (DO NOT VERSION)
+crx-quickstart/
+crx-quickstart/**
+repository/
+repository/**
+launchpad/
+launchpad/**
+logs/
+logs/**
+*.h2.db
+*.data
+*.lock
+
+# Common large / generated
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.dmg
+*.iso
+*.sqlite
+*.db
+
+# Docker / local volumes
+**/data/
+**/volumes/
+
+# --- Big vendor/framework trees (do not version) ---
+Magento/
+Magento/**
+Magento-Open-Source/
+Magento-Open-Source/**
+
+# If you *do* keep Magento-Open-Source for reference, at least ignore vendor/
+# Magento-Open-Source/vendor/
+# Magento-Open-Source/vendor/**
+
+# --- Nested git repos inside monorepo (leave them alone) ---
+Angular2/angular2-playground/
+Angular2/hello-world-mosh/
+Github/claude-mcp-servers/
+Github/docker-crawler/
+
+# --- Email captures / local artifacts ---
+FakeSMTP/received-emails/
+FakeSMTP/received-emails/**
+
+# --- Logs / dumps ---
+**/threaddumps/
+**/threaddumps/**
+**/*.txt.gz
+
+# omit any top-level git repos
+**/.git/
+
+# AEM installs / runtime trees (keep out of monorepo)
+AEM-*/
+AEM-*/**
+AARP-AEM-6.5-Author/
+AARP-AEM-6.5-Author/**
+aem-instances/
+aem-instances/**
+
+# omit nested git repos
+adobe/aep-ai-center/
+adobe/aephealthviewer-open/
+adobe/cja_auto_sdr/
+adobe/experience-platform-postman-samples/
+aem-apps/aarp/appdev/aarp-now/
+aem-apps/aarp/appdev/aarp-overlays/
+aem-apps/aarp/appdev/cq/
+aem-apps/aarp/appdev/smc-email/
+aem-apps/aarp/appdev/ss-aem/
+aem-apps/aarp/appdev/uxdia/
+aem-apps/acs-aem-commons/
+aem-apps/aem-cif-guides-venia/
+aem-apps/aem-core-cif-components/
+aem-apps/aem-core-wcm-components/
+aem-apps/aem-guides-wknd-spa/
+aem-apps/aem-guides-wknd/
+aem-apps/aem-wknd-graphql-spa-a50-react-cloud/
+aem-apps/AEMaaCS-TEK/TEKsystemsGlobalAmericasPartnerSandboxProgram-p48464-uk25096/
+aem-apps/archetype24/
+aem-apps/archetype30/
+aem-apps/commerce-cif-graphql-client/
+aem-apps/commerce-cif-magento-graphql/
+aem-apps/lifeplus-develop/
+aem-apps/nextjs/aem-headless-app-templates/
+aem-apps/rh/rhcc/RedHatProgram-p63456-uk81148/
+aem-apps/sazerac/aem_buffalotracedistillery/
+aem-apps/sazerac/aem_corporate/
+aem-apps/sazerac/aem_dispatchers/
+aem-apps/sazerac/aem_fireball/
+aem-apps/sazerac/aem_global/
+aem-apps/sazerac/aem_mr_boston/
+aem-apps/sazerac/aem_sazerac_blueprint/
+aem-apps/sazerac/aem_thomasmoore/
+aem-apps/sazerac/magento_store/
+aem-apps/sazerac/ror_southerncomfort/
+aem-apps/sazerac/sazerac-cif-core-components/
+aem-apps/wknd-acdl/
+agentic-ai/n8n/
+alpinehelloworld/
+Angular2/angular2-playground/
+Angular2/hello-world-mosh/
+c++/Library-Management-System/
+Github/claude-mcp-servers/
+Github/claude-mcp-servers/github-mcp-server/
+Github/claude-mcp-servers/mcp-agents-orchestra/
+Github/claude-mcp-servers/mcp-mem0/
+Github/claude-mcp-servers/mcp-webresearch/
+Github/claude-mcp-servers/piapi-mcp-server/
+Github/claude-mcp-servers/tadasant_mcp-server-stability-ai/
+Github/claude-mcp-servers/tavily-mcp/
+Github/claude-mcp-servers/web-search/
+Github/docker-crawler/
+js/charting_generic_enhanced/
+js/react/csv-chart-tool/
+lamba-mcp-client/
+lamba-mcp-server/
+m2-sample-data/magento2-sample-data/
+Magento/
+Magento/src/app/design/frontend/Stareyed/
+md-to-pdf/
+My-Github/ang-todos/
+My-Github/inventica/
+My-Github/react-times/
+My-Github/sikhtimes/
+My-Github/todos/
+Python/timeline/
+Salesforce-APIS-with-Postman-Github/postman-salesforce-apis/
+stareyed-docker-images/
+
+# --- Python environments / dependencies ---
+**/.venv/
+**/venv/
+**/ENV/
+**/env/
+**/virtualenv/
+**/virtualenvs/
+
+# If you keep envs under a specific folder (you do)
+Python/Environments/
+Python/Environments/**
+
+# Catch-all for installed python deps if they appear elsewhere
+**/site-packages/
+**/site-packages/**
+**/*.dist-info/
+**/*.egg-info/
+
+# --- hard block: python envs anywhere ---
+Python/Environments/
+Python/Environments/**
+
+**/.venv/
+**/venv/
+**/env/
+**/ENV/
+
+**/site-packages/
+**/site-packages/**
+**/*.dist-info/
+**/*.egg-info/
+**/pyvenv.cfg
+**/pip-selfcheck.json
+
+# third-party clones / reference repos
+Python/LLMs-from-scratch-main/
+Python/LLMs-from-scratch-main/**
+
+# data dumps / outputs
+**/downloads/
+**/*.csv
+**/*.tsv
+
+# notebooks output checkpoints
+**/.ipynb_checkpoints/
+
+# large media (optional)
+**/*.png
+**/*.jpg
+**/*.jpeg
+**/*.gif
+**/*.mp4
+**/*.mov
+
+# --- Virtualenvs that are inside project folders (bin/ + pyvenv.cfg + lib/pythonX.Y/site-packages) ---
+**/pyvenv.cfg
+**/bin/activate
+**/bin/activate.*
+**/bin/pip
+**/bin/pip3
+**/bin/python
+**/bin/python3
+**/bin/flask
+**/bin/gunicorn
+**/lib/python*/site-packages/
+**/lib/python*/site-packages/**
+**/lib/python*/dist-packages/
+**/lib/python*/dist-packages/**
+
+# --- venv binaries with version suffixes (pip3.12, python3.12, etc.) ---
+**/bin/pip*
+**/bin/python*
+**/bin/activate*
+**/bin/gunicorn*
+**/bin/flask*
+
+# --- Airflow install/env noise (keep dags only) ---
+airflow/bin/
+airflow/bin/**
+airflow/include/
+airflow/include/**
+airflow/airflow-webserver.pid
+
+# Keep this if it's your config; otherwise ignore too:
+# airflow/airflow.cfg
+
+# --- Local docker runtime artifacts ---
+**/*.pid
+**/standalone_admin_password.txt
+
+# --- Local tool configs / secrets ---
+claude/home/.claude/settings.local.json
+
+# --- Certificates / keys (usually should not be versioned) ---
+**/*.crt
+**/*.cer
+**/*.key
+**/ca_bundle.crt
+
+# --- Local python/cli bins inside projects ---
+**/bin/normalizer
+**/bin/distro
+**/bin/httpx
+**/bin/openai
+**/bin/tqdm
+
+# --- Vendor binaries / drivers ---
+redshift/**
+
+# --- Binary media (optional) ---
+**/*.wav
+
+# --- Random local scratch files ---
+git-add-dry-run.txt
+readme.pdf
+
+# Airflow local install (keep dags + configs only)
+airflow/bin/
+airflow/include/
+airflow/lib/
+airflow/share/
+airflow/*.pid
+
+# docker-airflow runtime artifacts
+docker-airflow/airflow/*.pid
+docker-airflow/airflow/standalone_admin_password.txt
+
+# downloaded/vendor tools (optional)
+AEMaaCS/**/aem-sdk-dispatcher-tools-*-unix.sh
+
+# random non-source artifacts
+bash/stitch-videos/photorec.se2
+
+# exact ignores
+claude/home/.claude/claude.md
+bash/stitch-videos/photorec.se2

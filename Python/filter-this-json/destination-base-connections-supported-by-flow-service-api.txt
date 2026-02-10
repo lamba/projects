@@ -1,0 +1,66 @@
+(V1) Adobe Target
+ABC Property
+AEP TRP Demo SDK Only
+AEP TRP Demo Target Only
+AEPDEMOTest
+AEPTraningLumaNS
+AEP_TESTCASE
+AJO Demo Sandbox
+AJO Demo Sandbox TRP
+AJO Demo Sandbox TRP 2
+AJO Demo Sandbox TRP 3
+AJO Retail Demo
+Adobe Analytics
+Adobe Audience Manager
+Adobe Target
+Amazon S3
+Azure Data Lake Gen2
+Custom Personalization With Attributes
+Customer Attributes
+Cy-Shop[SR]
+Cy-Shop[SR] copy
+CyShop(SR)
+DNK-Nightlife[SR] copy
+Dentsu Global Partner Sandbox
+Facebook
+Google Ads
+HC Web SDK Tag Course
+HTTP API
+HTTP CONNECTION1 LUMA JM
+LUMA(SR)
+Luma Platform Tutorial - ST
+Luma Web Events Source(SR)
+Luma Web Tutorial Training krishna
+Luma's FTP Account(SR)
+LumaTrainingWave4NS
+Merk Web SDK 
+Merkle GBQ DEV
+Merkle Magento POC
+Merkury Data Source
+Merkury Tag Identity
+Merkury Test plain s3
+MerkuryTag_Ingestion
+Message Feedback
+Microsoft Bing
+Nightlife(SR)
+Nordics TGJ Developer
+Nordics Test
+Postman Streaming
+Prabu Property
+S3-AKIAJPTCHKA3ZFZAH4SA
+Sai_WeRetail
+Sample connection
+Sample streaming connection
+Samsung
+SeanD_WebSDK
+The Trade Desk - CRM NAMER and APAC
+UPS Base Connection - AEP Demo User
+WKND_AEM_AEP_AJO_SFMC__TARGET_POC
+WKND_AEM_AEP_AJO_SFMC__TARGET_POC copy
+WKND_AEM_AEP_AJO_SFMC__TARGET_POC copy 2
+WinWithPlatform
+amazon-s3
+generate share id
+mohanty - globalThL(web)
+yasar - AEP Demo - (12/08/2020) (web)
+yasar - Demo System - AEPEnablementFY22 (07/06/2022) (enablement)

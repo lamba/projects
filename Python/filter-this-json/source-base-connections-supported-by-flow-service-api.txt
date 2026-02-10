@@ -1,0 +1,70 @@
+Account Segmentation Batch Evaluation Source Connection
+Any Event at any time
+DCAI_ARCH_DELL_AMER
+Datalake Source Connection
+File Upload Source Connection
+Merkury Data Source
+Merkury Identity Destination
+Merkury Tag Identity
+New Source Connection - 2023-12-04T12:03:50-05:00
+New Source Connection - 2023-12-04T12:15:48-05:00
+New Source Connection - 2024-01-10T09:47:16-05:00
+New Source Connection - 2024-02-01T16:23:10-05:00
+New Source Connection - 2024-02-01T16:26:40-05:00
+New Source Connection - 2024-02-01T16:27:52-05:00
+New Source Connection - 2024-02-01T16:29:14-05:00
+New Source Connection - 2024-02-01T16:31:59-05:00
+New Source Connection - 2024-02-21T09:33:10-05:00
+New Source Connection - 2024-02-21T09:46:55-05:00
+New Source Connection - 2024-02-29T16:30:03-05:00
+New Source Connection - 2024-02-29T16:34:53-05:00
+New Source Connection - 2024-03-01T11:29:14-05:00
+New Source Connection - 2024-05-09T10:39:36-04:00
+New Source Connection - 2024-09-21T07:52:13-06:00
+Query Service Source Connection b08c29ca112340479248dd91fb34a509
+Save audience
+Sharing Example
+Source Connection for Merkle Demo App
+Source Connection for Merkury Identity
+Source Connection for derek.selby-1474525404 - Carvelo Basic Derek v1 (mobile)
+Source Connection for derek.selby-1474525404 - Carvelo Basic Derek v1 (web)
+Source Connection for jazzpsingh-959884784 - Luma Gmail (mobile)
+Source Connection for jazzpsingh-959884784 - Luma Gmail (web)
+Source Connection for jsingh-4080974054 - Luma May 2024 (mobile)
+Source Connection for jsingh-4080974054 - Luma May 2024 (web)
+Source Connection for jsingh-4080974054 - Retail-Basic (web)
+Source Connection for jsingh-4080974054 - RetailAdvanced-Jas (mobile)
+Source Connection for jsingh-4080974054 - RetailAdvanced-Jas (web)
+Source Connection for jsingh-4080974054 - Travel - Basic  (mobile)
+Source Connection for jsingh-4080974054 - Travel - Basic  (web)
+Source Connection for meda - DSN Testing (mobile)
+Source Connection for meda - DSN Testing (web)
+Source Connection for meda - DSN Testing WKND (mobile)
+Source Connection for meda - DSN Testing WKND (web)
+Source Connection for meda - DSN Testing WKND adv (mobile)
+Source Connection for meda - DSN Testing WKND adv (web)
+Source Connection for meda - DSN Testing- SM0205 (mobile)
+Source Connection for meda - DSN Testing- SM0205 (web)
+Source Connection for meda - DSNTesting (mobile)
+Source Connection for meda - DSNTesting (web)
+Source Connection for sandboxprovision - Demo System (mobile)
+Source Connection for sandboxprovision - Demo System (web)
+Streaming Ingestion Source Connection for dataset 64e78faf2837a228d3f36584 
+Streaming Ingestion Source Connection for dataset 64e7ae1e91ab7828d3094c24 
+Streaming Ingestion Source Connection for dataset 65301d3903086028d3348360 
+Streaming Ingestion Source Connection for dataset 656e00bb5555c228d3ea61d5 
+Streaming Ingestion Source Connection for dataset 6577285c0b857d2c9f1e43a0 
+Streaming Ingestion Source Connection for dataset 659d5aa60c769d2c9efa8f3a 
+Streaming Ingestion Source Connection for dataset 65ea2061b151862c9f0e2c2f 
+Streaming Ingestion Source Connection for dataset 66749a4ea181dc2aee276774 
+Streaming Ingestion Source Connection for dataset 66749a4f29f9a62c9f74e222 
+Streaming Ingestion Source Connection for dataset 66749a6595396e2c9d27e0d8 
+Streaming Ingestion Source Connection for dataset 66749a6648cd2a2c9fdc1059 
+Streaming Ingestion Source Connection for dataset 66749a7586447d2c9d2d80b0 
+Streaming Ingestion Source Connection for dataset 66749a764f16b72c9f309283 
+Streaming Ingestion Source Connection for dataset 66749a77dbd6662c9e4a9324 
+Streaming Ingestion Source Connection for dataset 66749aa3c11c652c9ff3a351 
+Streaming Ingestion Source Connection for dataset 66749aa4c9830c2c9f6ec5b0 
+Streaming Ingestion Source Connection for dataset 66bbd67adccd922aeef121f9 
+Streaming Ingestion Source Connection for dataset 66c6f666d711d52aee2e4b1d 
+krg test

@@ -1,0 +1,3360 @@
+{
+    "items": [
+        {
+            "id": "b82c0a49-54ae-497a-9616-58d49050cd8b",
+            "createdAt": 1726926733670,
+            "updatedAt": 1726926733685,
+            "createdBy": "7191295F63B943A20A495CC9@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "7191295F63B943A20A495CC9@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-09-21T07:52:13-06:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"090159bb-0000-0200-0000-66eecf8d0000\"",
+            "etag": "\"090159bb-0000-0200-0000-66eecf8d0000\"",
+            "lastOperation": {
+                "started": 1726926733670,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "745407c6-9099-438d-9ea2-cd2bdfc586d8",
+            "createdAt": 1726132194132,
+            "updatedAt": 1726132194151,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSNTesting (mobile)",
+            "description": "Source Connection for meda - DSNTesting (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "f2a1274c-ef07-4218-884a-13b9a8a649f5"
+            },
+            "version": "\"0c00142a-0000-0200-0000-66e2afe20000\"",
+            "etag": "\"0c00142a-0000-0200-0000-66e2afe20000\"",
+            "lastOperation": {
+                "started": 1726132194132,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "e5e71bc7-faa3-422a-a38d-3c4cdeba5300",
+            "createdAt": 1726132174420,
+            "updatedAt": 1726132174437,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSNTesting (web)",
+            "description": "Source Connection for meda - DSNTesting (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "36de07d3-0c14-474a-b5a7-ded640d4d56a"
+            },
+            "version": "\"0c00032a-0000-0200-0000-66e2afce0000\"",
+            "etag": "\"0c00032a-0000-0200-0000-66e2afce0000\"",
+            "lastOperation": {
+                "started": 1726132174420,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "ce90c1ee-0677-4059-bf15-cb74e0a12d86",
+            "createdAt": 1724315254829,
+            "updatedAt": 1724315255096,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66c6f666d711d52aee2e4b1d ",
+            "description": "Streaming Ingestion Source Connection 66c6f666d711d52aee2e4b1d",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66c6f666d711d52aee2e4b1d"
+            },
+            "version": "\"3100ab98-0000-0200-0000-66c6f6770000\"",
+            "etag": "\"3100ab98-0000-0200-0000-66c6f6770000\"",
+            "lastOperation": {
+                "started": 1724315254829,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "96b44701-04b6-4196-b44d-bafb631e5c18",
+            "createdAt": 1723586490141,
+            "updatedAt": 1723586490679,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66bbd67adccd922aeef121f9 ",
+            "description": "Streaming Ingestion Source Connection 66bbd67adccd922aeef121f9",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66bbd67adccd922aeef121f9"
+            },
+            "version": "\"e8009dcc-0000-0200-0000-66bbd7ba0000\"",
+            "etag": "\"e8009dcc-0000-0200-0000-66bbd7ba0000\"",
+            "lastOperation": {
+                "started": 1723586490141,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "b3a73e9b-e3c1-448f-b533-3cbe8772b474",
+            "createdAt": 1723586181677,
+            "updatedAt": 1723586181677,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"e800e7ca-0000-0200-0000-66bbd6850000\"",
+            "etag": "\"e800e7ca-0000-0200-0000-66bbd6850000\"",
+            "lastOperation": {
+                "started": 1723586181677,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "e6690692-14a3-46e8-89e9-e5494c4be73a",
+            "createdAt": 1723585994180,
+            "updatedAt": 1723585994180,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "5f97044170f448194cf0a446"
+            },
+            "version": "\"e800ecc9-0000-0200-0000-66bbd5ca0000\"",
+            "etag": "\"e800ecc9-0000-0200-0000-66bbd5ca0000\"",
+            "lastOperation": {
+                "started": 1723585994180,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "b72f2489-4400-4195-afbc-4229987a71f1",
+            "createdAt": 1723585983070,
+            "updatedAt": 1723585983070,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "5f97044170f448194cf0a446"
+            },
+            "version": "\"e800ddc9-0000-0200-0000-66bbd5bf0000\"",
+            "etag": "\"e800ddc9-0000-0200-0000-66bbd5bf0000\"",
+            "lastOperation": {
+                "started": 1723585983070,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "f3d76ae8-3d50-4ca1-b251-366dcf7f34c8",
+            "createdAt": 1718917843550,
+            "updatedAt": 1718917843570,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for derek.selby-1474525404 - Carvelo Basic Derek v1 (mobile)",
+            "description": "Source Connection for derek.selby-1474525404 - Carvelo Basic Derek v1 (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "ffe93f67-7313-4232-bd96-881ad78bffb0"
+            },
+            "version": "\"2400f207-0000-0200-0000-66749ad30000\"",
+            "etag": "\"2400f207-0000-0200-0000-66749ad30000\"",
+            "lastOperation": {
+                "started": 1718917843550,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "b49928a4-ada5-445c-8567-6f5aeeaed70b",
+            "createdAt": 1718917829330,
+            "updatedAt": 1718917829349,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for derek.selby-1474525404 - Carvelo Basic Derek v1 (web)",
+            "description": "Source Connection for derek.selby-1474525404 - Carvelo Basic Derek v1 (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "a2f2beaf-8a1e-462b-b3f3-5679afae9cb4"
+            },
+            "version": "\"24007507-0000-0200-0000-66749ac50000\"",
+            "etag": "\"24007507-0000-0200-0000-66749ac50000\"",
+            "lastOperation": {
+                "started": 1718917829330,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "27bed629-9bf0-4aab-9a13-2a28a383c5ac",
+            "createdAt": 1718917798894,
+            "updatedAt": 1718917799148,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749aa4c9830c2c9f6ec5b0 ",
+            "description": "Streaming Ingestion Source Connection 66749aa4c9830c2c9f6ec5b0",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749aa4c9830c2c9f6ec5b0"
+            },
+            "version": "\"24008d06-0000-0200-0000-66749aa70000\"",
+            "etag": "\"24008d06-0000-0200-0000-66749aa70000\"",
+            "lastOperation": {
+                "started": 1718917798894,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "11a71291-1f31-4756-a260-dba97fd086f4",
+            "createdAt": 1718917797695,
+            "updatedAt": 1718917797891,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749aa3c11c652c9ff3a351 ",
+            "description": "Streaming Ingestion Source Connection 66749aa3c11c652c9ff3a351",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749aa3c11c652c9ff3a351"
+            },
+            "version": "\"24008606-0000-0200-0000-66749aa50000\"",
+            "etag": "\"24008606-0000-0200-0000-66749aa50000\"",
+            "lastOperation": {
+                "started": 1718917797695,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "d1daccf0-f7a1-4cef-a029-29091ce725e3",
+            "createdAt": 1718917754632,
+            "updatedAt": 1718917754917,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749a77dbd6662c9e4a9324 ",
+            "description": "Streaming Ingestion Source Connection 66749a77dbd6662c9e4a9324",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749a77dbd6662c9e4a9324"
+            },
+            "version": "\"24003405-0000-0200-0000-66749a7a0000\"",
+            "etag": "\"24003405-0000-0200-0000-66749a7a0000\"",
+            "lastOperation": {
+                "started": 1718917754632,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "1944e920-0a36-475f-94da-94c87bcbd366",
+            "createdAt": 1718917752700,
+            "updatedAt": 1718917752920,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749a7586447d2c9d2d80b0 ",
+            "description": "Streaming Ingestion Source Connection 66749a7586447d2c9d2d80b0",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749a7586447d2c9d2d80b0"
+            },
+            "version": "\"24001905-0000-0200-0000-66749a780000\"",
+            "etag": "\"24001905-0000-0200-0000-66749a780000\"",
+            "lastOperation": {
+                "started": 1718917752700,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "d2592adf-2568-4920-a59f-34b8a103d38e",
+            "createdAt": 1718917752353,
+            "updatedAt": 1718917752605,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749a764f16b72c9f309283 ",
+            "description": "Streaming Ingestion Source Connection 66749a764f16b72c9f309283",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749a764f16b72c9f309283"
+            },
+            "version": "\"24001005-0000-0200-0000-66749a780000\"",
+            "etag": "\"24001005-0000-0200-0000-66749a780000\"",
+            "lastOperation": {
+                "started": 1718917752353,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "6116f811-86c6-4448-a6a2-007ec81ec589",
+            "createdAt": 1718917736510,
+            "updatedAt": 1718917736738,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749a6595396e2c9d27e0d8 ",
+            "description": "Streaming Ingestion Source Connection 66749a6595396e2c9d27e0d8",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749a6595396e2c9d27e0d8"
+            },
+            "version": "\"24007304-0000-0200-0000-66749a680000\"",
+            "etag": "\"24007304-0000-0200-0000-66749a680000\"",
+            "lastOperation": {
+                "started": 1718917736510,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "1f4b93d1-4205-4432-8756-92895cf1b463",
+            "createdAt": 1718917736206,
+            "updatedAt": 1718917736437,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749a6648cd2a2c9fdc1059 ",
+            "description": "Streaming Ingestion Source Connection 66749a6648cd2a2c9fdc1059",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749a6648cd2a2c9fdc1059"
+            },
+            "version": "\"24006f04-0000-0200-0000-66749a680000\"",
+            "etag": "\"24006f04-0000-0200-0000-66749a680000\"",
+            "lastOperation": {
+                "started": 1718917736206,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "b0db063c-d6cd-47e7-82fb-3b91600b0bd5",
+            "createdAt": 1718917713456,
+            "updatedAt": 1718917713761,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749a4ea181dc2aee276774 ",
+            "description": "Streaming Ingestion Source Connection 66749a4ea181dc2aee276774",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749a4ea181dc2aee276774"
+            },
+            "version": "\"2400b703-0000-0200-0000-66749a510000\"",
+            "etag": "\"2400b703-0000-0200-0000-66749a510000\"",
+            "lastOperation": {
+                "started": 1718917713456,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "00b57fbe-f45f-4ead-888b-c508cd2ddcf8",
+            "createdAt": 1718917713149,
+            "updatedAt": 1718917713463,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 66749a4f29f9a62c9f74e222 ",
+            "description": "Streaming Ingestion Source Connection 66749a4f29f9a62c9f74e222",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "66749a4f29f9a62c9f74e222"
+            },
+            "version": "\"2400b203-0000-0200-0000-66749a510000\"",
+            "etag": "\"2400b203-0000-0200-0000-66749a510000\"",
+            "lastOperation": {
+                "started": 1718917713149,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "8efd9597-781a-4b6a-a368-bc44f038e932",
+            "createdAt": 1715265576542,
+            "updatedAt": 1715265577058,
+            "createdBy": "6F77295863B943A00A495F92@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "6F77295863B943A00A495F92@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-05-09T10:39:36-04:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "594e12e4-33a7-4f50-86fb-e82d60f7d4c8",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "bc7b00d6-623a-4dfc-9fdb-f1240aeadaeb",
+                "version": "1.0"
+            },
+            "params": {
+                "sourceId": "Merkury Data Source",
+                "inletUrl": "https://dcs.adobedc.net/collection/80260bbb1f8c547a2bd6f53afed8cfe6b9b7f49c568b66cb3636d57ec1525866",
+                "inletId": "80260bbb1f8c547a2bd6f53afed8cfe6b9b7f49c568b66cb3636d57ec1525866",
+                "dataType": "xdm",
+                "name": "Merkury Data Source"
+            },
+            "version": "\"a0018b2f-0000-0200-0000-663ce0290000\"",
+            "etag": "\"a0018b2f-0000-0200-0000-663ce0290000\"",
+            "inheritedAttributes": {
+                "baseConnection": {
+                    "id": "594e12e4-33a7-4f50-86fb-e82d60f7d4c8",
+                    "connectionSpec": {
+                        "id": "bc7b00d6-623a-4dfc-9fdb-f1240aeadaeb",
+                        "version": "1.0"
+                    }
+                }
+            },
+            "lastOperation": {
+                "started": 1715265576542,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "05e9ed0d-c982-484f-af3e-ab16f158e4c8",
+            "createdAt": 1715059724959,
+            "updatedAt": 1715059725139,
+            "createdBy": "universal-segmentation-provisioning@AdobeService",
+            "updatedBy": "universal-segmentation-provisioning@AdobeService",
+            "createdClient": "universal-segmentation-provisioning",
+            "updatedClient": "universal-segmentation-provisioning",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Account Segmentation Batch Evaluation Source Connection",
+            "description": "Account Segmentation Batch Evaluation Source Connection",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "8a9c3494-9708-43d7-ae3f-cda01e5030e1",
+                "version": "1.0"
+            },
+            "version": "\"43016356-0000-0200-0000-6639bc0d0000\"",
+            "etag": "\"43016356-0000-0200-0000-6639bc0d0000\"",
+            "lastOperation": {
+                "started": 1715059724959,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "ProfileFragments",
+                "id": "ups"
+            }
+        },
+        {
+            "id": "12fdcda1-aa11-4c55-967a-bc5c2811125e",
+            "createdAt": 1714856611094,
+            "updatedAt": 1714856611094,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"2601a0e0-0000-0200-0000-6636a2a30000\"",
+            "etag": "\"2601a0e0-0000-0200-0000-6636a2a30000\"",
+            "lastOperation": {
+                "started": 1714856611094,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "6de48948-7ad3-4fc7-b75f-3cbe3c87c457",
+            "createdAt": 1714729806167,
+            "updatedAt": 1714729806182,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing- SM0205 (mobile)",
+            "description": "Source Connection for meda - DSN Testing- SM0205 (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "bfc841ee-6ba3-4135-9149-421fe2da864c"
+            },
+            "version": "\"0201f25d-0000-0200-0000-6634b34e0000\"",
+            "etag": "\"0201f25d-0000-0200-0000-6634b34e0000\"",
+            "lastOperation": {
+                "started": 1714729806167,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "1f8d6775-2087-449a-a824-330b06d26507",
+            "createdAt": 1714729779488,
+            "updatedAt": 1714729779502,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing- SM0205 (web)",
+            "description": "Source Connection for meda - DSN Testing- SM0205 (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "adbe591c-ef70-4eb5-9654-eb3b33314c5b"
+            },
+            "version": "\"0201325b-0000-0200-0000-6634b3330000\"",
+            "etag": "\"0201325b-0000-0200-0000-6634b3330000\"",
+            "lastOperation": {
+                "started": 1714729779488,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "18c25eed-ccb6-45f1-a58d-3cc34873954c",
+            "createdAt": 1714659240924,
+            "updatedAt": 1714659240938,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jazzpsingh-959884784 - Luma Gmail (mobile)",
+            "description": "Source Connection for jazzpsingh-959884784 - Luma Gmail (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "f95c1192-c53f-4baf-98ae-f1942328a67b"
+            },
+            "version": "\"c300f815-0000-0200-0000-66339fa80000\"",
+            "etag": "\"c300f815-0000-0200-0000-66339fa80000\"",
+            "lastOperation": {
+                "started": 1714659240924,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "233b56ff-daa6-4e20-a159-0c3110f62e94",
+            "createdAt": 1714659224090,
+            "updatedAt": 1714659224109,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jazzpsingh-959884784 - Luma Gmail (web)",
+            "description": "Source Connection for jazzpsingh-959884784 - Luma Gmail (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "2edd5de1-dc55-4c24-87e5-c43ecf52a413"
+            },
+            "version": "\"c300d315-0000-0200-0000-66339f980000\"",
+            "etag": "\"c300d315-0000-0200-0000-66339f980000\"",
+            "lastOperation": {
+                "started": 1714659224090,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "6e198dfa-0026-41a3-a28e-60d76af2ce7a",
+            "createdAt": 1714657889986,
+            "updatedAt": 1714657890019,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jsingh-4080974054 - Luma May 2024 (mobile)",
+            "description": "Source Connection for jsingh-4080974054 - Luma May 2024 (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "88c60de2-24e7-41f0-88d2-d2679c8fcb07"
+            },
+            "version": "\"c300a900-0000-0200-0000-66339a620000\"",
+            "etag": "\"c300a900-0000-0200-0000-66339a620000\"",
+            "lastOperation": {
+                "started": 1714657889986,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "4f89bc92-f123-413b-b226-a987c322bb5a",
+            "createdAt": 1714657869159,
+            "updatedAt": 1714657869177,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jsingh-4080974054 - Luma May 2024 (web)",
+            "description": "Source Connection for jsingh-4080974054 - Luma May 2024 (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "08986c1e-9add-4e00-a2fc-3cf6703445d7"
+            },
+            "version": "\"c3006300-0000-0200-0000-66339a4d0000\"",
+            "etag": "\"c3006300-0000-0200-0000-66339a4d0000\"",
+            "lastOperation": {
+                "started": 1714657869159,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "04f3693a-f60c-455b-bcad-c158aac6bb5a",
+            "createdAt": 1714656168463,
+            "updatedAt": 1714656168478,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing WKND adv (mobile)",
+            "description": "Source Connection for meda - DSN Testing WKND adv (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "ec70d687-47b4-486e-9d11-692e7c5b16a1"
+            },
+            "version": "\"c20020e8-0000-0200-0000-663393a80000\"",
+            "etag": "\"c20020e8-0000-0200-0000-663393a80000\"",
+            "lastOperation": {
+                "started": 1714656168463,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "d5fae621-ea07-46ec-88bd-8a74accde50b",
+            "createdAt": 1714656142173,
+            "updatedAt": 1714656142195,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing WKND adv (web)",
+            "description": "Source Connection for meda - DSN Testing WKND adv (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "3e71875c-8d55-4139-a2c4-6bfeeeee2466"
+            },
+            "version": "\"c200e0e7-0000-0200-0000-6633938e0000\"",
+            "etag": "\"c200e0e7-0000-0200-0000-6633938e0000\"",
+            "lastOperation": {
+                "started": 1714656142173,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "c4d7dc94-e7dc-4ee4-8ef4-c3f020163def",
+            "createdAt": 1714655902825,
+            "updatedAt": 1714655902840,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing WKND (mobile)",
+            "description": "Source Connection for meda - DSN Testing WKND (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "568da11c-0fd2-47ea-a6e0-3d236eb532b6"
+            },
+            "version": "\"c200f5af-0000-0200-0000-6633929e0000\"",
+            "etag": "\"c200f5af-0000-0200-0000-6633929e0000\"",
+            "lastOperation": {
+                "started": 1714655902825,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "c78745f9-7d81-4953-9c59-2d58ad960e4e",
+            "createdAt": 1714655885493,
+            "updatedAt": 1714655885506,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing WKND (web)",
+            "description": "Source Connection for meda - DSN Testing WKND (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "962a723a-4820-40b7-9ea1-af698068e820"
+            },
+            "version": "\"c200e5a0-0000-0200-0000-6633928d0000\"",
+            "etag": "\"c200e5a0-0000-0200-0000-6633928d0000\"",
+            "lastOperation": {
+                "started": 1714655885493,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "7a406e40-4c18-4773-bfc5-645ee02608b0",
+            "createdAt": 1714655782351,
+            "updatedAt": 1714655782370,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing (mobile)",
+            "description": "Source Connection for meda - DSN Testing (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "05450680-5c9c-472f-ae6d-7e822e570573"
+            },
+            "version": "\"c200fd4b-0000-0200-0000-663392260000\"",
+            "etag": "\"c200fd4b-0000-0200-0000-663392260000\"",
+            "lastOperation": {
+                "started": 1714655782351,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "e0a9749d-9353-4b7e-9c54-28e435c860dd",
+            "createdAt": 1714655761752,
+            "updatedAt": 1714655761773,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for meda - DSN Testing (web)",
+            "description": "Source Connection for meda - DSN Testing (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "592b583c-7a2b-458b-8b05-13e2b3df3d1f"
+            },
+            "version": "\"c200e44b-0000-0200-0000-663392110000\"",
+            "etag": "\"c200e44b-0000-0200-0000-663392110000\"",
+            "lastOperation": {
+                "started": 1714655761752,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "dcca37f2-e56b-4d2e-88c1-84f35363ccb1",
+            "createdAt": 1714487078343,
+            "updatedAt": 1714487078361,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jsingh-4080974054 - Travel - Basic  (mobile)",
+            "description": "Source Connection for jsingh-4080974054 - Travel - Basic  (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "92ddabd3-685b-48f9-bee8-bf784e9c7f13"
+            },
+            "version": "\"8c003d63-0000-0200-0000-6630ff260000\"",
+            "etag": "\"8c003d63-0000-0200-0000-6630ff260000\"",
+            "lastOperation": {
+                "started": 1714487078343,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "fe980328-a364-4e58-923e-4ef64975e19b",
+            "createdAt": 1714486945447,
+            "updatedAt": 1714486945466,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jsingh-4080974054 - Travel - Basic  (web)",
+            "description": "Source Connection for jsingh-4080974054 - Travel - Basic  (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "5a8f267e-c45e-4d99-8794-bc3c23cc6845"
+            },
+            "version": "\"8c005e61-0000-0200-0000-6630fea10000\"",
+            "etag": "\"8c005e61-0000-0200-0000-6630fea10000\"",
+            "lastOperation": {
+                "started": 1714486945447,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "c984f5cd-096f-45ef-a090-cee02188d365",
+            "createdAt": 1714408384806,
+            "updatedAt": 1714408386036,
+            "createdBy": "acp_foundation_queryService@AdobeID",
+            "updatedBy": "acp_foundation_queryService@AdobeID",
+            "createdClient": "acp_foundation_queryService",
+            "updatedClient": "acp_foundation_queryService",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Query Service Source Connection b08c29ca112340479248dd91fb34a509",
+            "description": "Query Service Source Connection b08c29ca112340479248dd91fb34a509",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "datasets": [
+                    {
+                        "datasetId": "656e00bb5555c228d3ea61d5"
+                    }
+                ]
+            },
+            "version": "\"770095e5-0000-0200-0000-662fcbc20000\"",
+            "etag": "\"770095e5-0000-0200-0000-662fcbc20000\"",
+            "lastOperation": {
+                "started": 1714408384806,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "357219f0-1620-42bd-9e5e-2a1ae6cabf36",
+            "createdAt": 1713776992832,
+            "updatedAt": 1713776992847,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for sandboxprovision - Demo System (mobile)",
+            "description": "Source Connection for sandboxprovision - Demo System (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "0ca7c246-7667-4f61-add3-0236ebbc765a"
+            },
+            "version": "\"39076b8e-0000-0200-0000-662629600000\"",
+            "etag": "\"39076b8e-0000-0200-0000-662629600000\"",
+            "lastOperation": {
+                "started": 1713776992832,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "623f5e1d-67c9-4ee2-a330-6dde50907135",
+            "createdAt": 1713776907073,
+            "updatedAt": 1713776907087,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for sandboxprovision - Demo System (web)",
+            "description": "Source Connection for sandboxprovision - Demo System (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "679f03e3-6ff6-4e49-a18f-90df7c46053e"
+            },
+            "version": "\"3907298e-0000-0200-0000-6626290b0000\"",
+            "etag": "\"3907298e-0000-0200-0000-6626290b0000\"",
+            "lastOperation": {
+                "started": 1713776907073,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "6e37f45b-f66a-4b01-b871-65220b5f8d06",
+            "createdAt": 1713761722440,
+            "updatedAt": 1713761722460,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for Merkle Demo App",
+            "description": "Source Connection for Merkle Demo App",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "d6d3d8fb-61e9-4158-8744-bc33f5315963"
+            },
+            "version": "\"380749b8-0000-0200-0000-6625edba0000\"",
+            "etag": "\"380749b8-0000-0200-0000-6625edba0000\"",
+            "lastOperation": {
+                "started": 1713761722440,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "b36c8d24-a4c0-4c05-bf63-1b513a7e7e20",
+            "createdAt": 1713539556917,
+            "updatedAt": 1713539556935,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jsingh-4080974054 - Retail-Basic (web)",
+            "description": "Source Connection for jsingh-4080974054 - Retail-Basic (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "db5a196f-f7c2-4e93-b84a-b07732d3a189"
+            },
+            "version": "\"030765d7-0000-0200-0000-662289e40000\"",
+            "etag": "\"030765d7-0000-0200-0000-662289e40000\"",
+            "lastOperation": {
+                "started": 1713539556917,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "6cc32cc3-43bd-48f5-9f93-9a13472b81c4",
+            "createdAt": 1713538715834,
+            "updatedAt": 1713538715853,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jsingh-4080974054 - RetailAdvanced-Jas (mobile)",
+            "description": "Source Connection for jsingh-4080974054 - RetailAdvanced-Jas (mobile)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "d13be8c9-d9be-4f7f-9587-153cc69a7b8b"
+            },
+            "version": "\"0307aacb-0000-0200-0000-6622869b0000\"",
+            "etag": "\"0307aacb-0000-0200-0000-6622869b0000\"",
+            "lastOperation": {
+                "started": 1713538715834,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "3fd334ea-8317-4c00-bb03-d33a6b5ec1bf",
+            "createdAt": 1713538618388,
+            "updatedAt": 1713538618403,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for jsingh-4080974054 - RetailAdvanced-Jas (web)",
+            "description": "Source Connection for jsingh-4080974054 - RetailAdvanced-Jas (web)",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "9ed9917a-1de0-4445-85d6-e447d66c9e4b"
+            },
+            "version": "\"030751ca-0000-0200-0000-6622863a0000\"",
+            "etag": "\"030751ca-0000-0200-0000-6622863a0000\"",
+            "lastOperation": {
+                "started": 1713538618388,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "14353b3b-4a65-4f06-9e27-27503734c6d7",
+            "createdAt": 1712931532455,
+            "updatedAt": 1712931533303,
+            "createdBy": "6F922A6F63B943A60A495FF5@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "6F922A6F63B943A60A495FF5@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "policy": {
+                "enforcementRefs": [
+                    "marketingActions/core/onsitePersonalization"
+                ]
+            },
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Sharing Example",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "6010a8c7-8f6a-4954-b149-d20d7e5c1bd8",
+                "version": "1.0"
+            },
+            "params": {
+                "name": "Sharing Example",
+                "segments": [
+                    {
+                        "id": "c930ead1-08c1-4873-a551-7378dfd52e18",
+                        "name": "Any Event at any time",
+                        "alias": "Any Event at any time",
+                        "type": "ups"
+                    },
+                    {
+                        "id": "2bf8b3fc-6c38-47ef-892d-c61701b3418d",
+                        "name": "krg test",
+                        "alias": "krg test",
+                        "type": "ups"
+                    },
+                    {
+                        "id": "a6786abd-5f37-4f11-ac09-736bb77af9ec",
+                        "name": "Save audience",
+                        "alias": "Save audience",
+                        "type": "ups"
+                    },
+                    {
+                        "id": "4d37233d-eec9-453f-8e5b-e05ec9112aad",
+                        "name": "DCAI_ARCH_DELL_AMER",
+                        "alias": "DCAI_ARCH_DELL_AMER",
+                        "type": "ups"
+                    }
+                ],
+                "idConfigurations": {
+                    "overlappingNsids": [
+                        4
+                    ]
+                }
+            },
+            "version": "\"1b01e726-0000-0200-0000-661942cd0000\"",
+            "etag": "\"1b01e726-0000-0200-0000-661942cd0000\"",
+            "providerRefId": "4087b0c1-bb18-438f-9e80-169e061da309",
+            "lastOperation": {
+                "started": 1712931532455,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "37ef9cf1-247b-489c-b2cb-c54e1675f452",
+            "createdAt": 1709854171957,
+            "updatedAt": 1709854171957,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "5f9b40cc025c54194cbeadf5"
+            },
+            "version": "\"ca01bd3e-0000-0200-0000-65ea4ddb0000\"",
+            "etag": "\"ca01bd3e-0000-0200-0000-65ea4ddb0000\"",
+            "lastOperation": {
+                "started": 1709854171957,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "ed7118a9-5328-49c4-bbad-69c4ccc8fa06",
+            "createdAt": 1709854170998,
+            "updatedAt": 1709854170998,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "5f9b40cc025c54194cbeadf5"
+            },
+            "version": "\"ca01b13e-0000-0200-0000-65ea4ddb0000\"",
+            "etag": "\"ca01b13e-0000-0200-0000-65ea4ddb0000\"",
+            "lastOperation": {
+                "started": 1709854170998,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "f803da3b-674c-468e-b26a-f37e1cdc56f0",
+            "createdAt": 1709847401508,
+            "updatedAt": 1709847401508,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "5f91fee6c19cd7194ac53b0e"
+            },
+            "version": "\"c7017440-0000-0200-0000-65ea33690000\"",
+            "etag": "\"c7017440-0000-0200-0000-65ea33690000\"",
+            "lastOperation": {
+                "started": 1709847401508,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "d44bb47d-66a3-4561-9ca0-087b060edf26",
+            "createdAt": 1709847399469,
+            "updatedAt": 1709847399469,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"c7015340-0000-0200-0000-65ea33670000\"",
+            "etag": "\"c7015340-0000-0200-0000-65ea33670000\"",
+            "lastOperation": {
+                "started": 1709847399469,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "c507ae03-7868-4c68-beac-970bd2388908",
+            "createdAt": 1709847000006,
+            "updatedAt": 1709847000006,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"c7013e2d-0000-0200-0000-65ea31d80000\"",
+            "etag": "\"c7013e2d-0000-0200-0000-65ea31d80000\"",
+            "lastOperation": {
+                "started": 1709847000006,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "5ea5881a-fdab-47d1-bf39-9ab3f99a4c65",
+            "createdAt": 1709842561964,
+            "updatedAt": 1709842561964,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"c50147b3-0000-0200-0000-65ea20810000\"",
+            "etag": "\"c50147b3-0000-0200-0000-65ea20810000\"",
+            "lastOperation": {
+                "started": 1709842561964,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "1ed7b640-df4a-44a8-a91f-fcb36c4dec29",
+            "createdAt": 1709842541884,
+            "updatedAt": 1709842542104,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 65ea2061b151862c9f0e2c2f ",
+            "description": "Streaming Ingestion Source Connection 65ea2061b151862c9f0e2c2f",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "65ea2061b151862c9f0e2c2f"
+            },
+            "version": "\"c5017ab2-0000-0200-0000-65ea206e0000\"",
+            "etag": "\"c5017ab2-0000-0200-0000-65ea206e0000\"",
+            "lastOperation": {
+                "started": 1709842541884,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "16dcbff9-8849-4af1-8bc8-0172be6dcd60",
+            "createdAt": 1709841503173,
+            "updatedAt": 1709841503173,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"c501ea79-0000-0200-0000-65ea1c5f0000\"",
+            "etag": "\"c501ea79-0000-0200-0000-65ea1c5f0000\"",
+            "lastOperation": {
+                "started": 1709841503173,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "6b26a342-4597-4c6c-aab9-5922dab6900d",
+            "createdAt": 1709310553502,
+            "updatedAt": 1709310553522,
+            "createdBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-03-01T11:29:14-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"50014dc1-0000-0200-0000-65e202590000\"",
+            "etag": "\"50014dc1-0000-0200-0000-65e202590000\"",
+            "lastOperation": {
+                "started": 1709310553502,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "b4013bcc-d75a-48ca-b393-1f8d93852a4f",
+            "createdAt": 1709242493050,
+            "updatedAt": 1709242493064,
+            "createdBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-29T16:34:53-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"3701e58b-0000-0200-0000-65e0f87d0000\"",
+            "etag": "\"3701e58b-0000-0200-0000-65e0f87d0000\"",
+            "lastOperation": {
+                "started": 1709242493050,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "a2262a1d-d0a7-43d0-b107-e3fb17d45e76",
+            "createdAt": 1709242206080,
+            "updatedAt": 1709242206141,
+            "createdBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-29T16:30:03-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"3701c57f-0000-0200-0000-65e0f75e0000\"",
+            "etag": "\"3701c57f-0000-0200-0000-65e0f75e0000\"",
+            "lastOperation": {
+                "started": 1709242206080,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "48efa73e-4940-4840-9b29-e5489c0cabd9",
+            "createdAt": 1708526815107,
+            "updatedAt": 1708526815126,
+            "createdBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-21T09:46:55-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"8a00fa7c-0000-0200-0000-65d60cdf0000\"",
+            "etag": "\"8a00fa7c-0000-0200-0000-65d60cdf0000\"",
+            "lastOperation": {
+                "started": 1708526815107,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "20e8b534-329a-4c12-902e-10fddc871d58",
+            "createdAt": 1708526704727,
+            "updatedAt": 1708526704727,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"8a007676-0000-0200-0000-65d60c700000\"",
+            "etag": "\"8a007676-0000-0200-0000-65d60c700000\"",
+            "lastOperation": {
+                "started": 1708526704727,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "5d546669-69eb-47fa-b27d-f2baf0605c0f",
+            "createdAt": 1708526291027,
+            "updatedAt": 1708526291027,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"8a00ba6b-0000-0200-0000-65d60ad30000\"",
+            "etag": "\"8a00ba6b-0000-0200-0000-65d60ad30000\"",
+            "lastOperation": {
+                "started": 1708526291027,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "26c76ba1-436b-437f-b6ce-df08cf44bdfa",
+            "createdAt": 1708525989808,
+            "updatedAt": 1708525989824,
+            "createdBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "6F10286063B943A60A495C3C@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-21T09:33:10-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"8a000363-0000-0200-0000-65d609a50000\"",
+            "etag": "\"8a000363-0000-0200-0000-65d609a50000\"",
+            "lastOperation": {
+                "started": 1708525989809,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "8a34f442-1933-41e0-92c0-989144c5e812",
+            "createdAt": 1708525895194,
+            "updatedAt": 1708525895194,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"8a00a960-0000-0200-0000-65d609470000\"",
+            "etag": "\"8a00a960-0000-0200-0000-65d609470000\"",
+            "lastOperation": {
+                "started": 1708525895194,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "9f4f31d6-baae-42b4-aa7b-f1b7e024804e",
+            "createdAt": 1708525799547,
+            "updatedAt": 1708525799547,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"8a00455e-0000-0200-0000-65d608e70000\"",
+            "etag": "\"8a00455e-0000-0200-0000-65d608e70000\"",
+            "lastOperation": {
+                "started": 1708525799547,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "9b4cf116-5ff1-4c98-9f34-3c26c7467138",
+            "createdAt": 1708525336964,
+            "updatedAt": 1708525336964,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"89005e98-0000-0200-0000-65d607180000\"",
+            "etag": "\"89005e98-0000-0200-0000-65d607180000\"",
+            "lastOperation": {
+                "started": 1708525336964,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "530f4ab7-a712-4c5d-ac6d-2ff5280a913f",
+            "createdAt": 1708525240470,
+            "updatedAt": 1708525240470,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"89002b95-0000-0200-0000-65d606b80000\"",
+            "etag": "\"89002b95-0000-0200-0000-65d606b80000\"",
+            "lastOperation": {
+                "started": 1708525240470,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "b72b5037-a821-404d-838c-3650772c964d",
+            "createdAt": 1708465127741,
+            "updatedAt": 1708465127741,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"7900fef3-0000-0200-0000-65d51be70000\"",
+            "etag": "\"7900fef3-0000-0200-0000-65d51be70000\"",
+            "lastOperation": {
+                "started": 1708465127741,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "e6e548e2-314d-4666-af85-0b8e0d013d67",
+            "createdAt": 1708465000732,
+            "updatedAt": 1708465000732,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"7900a573-0000-0200-0000-65d51b680000\"",
+            "etag": "\"7900a573-0000-0200-0000-65d51b680000\"",
+            "lastOperation": {
+                "started": 1708465000733,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "285cfa63-9ad6-40ad-9179-6ae177672636",
+            "createdAt": 1708464516139,
+            "updatedAt": 1708464516139,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"7900ea62-0000-0200-0000-65d519840000\"",
+            "etag": "\"7900ea62-0000-0200-0000-65d519840000\"",
+            "lastOperation": {
+                "started": 1708464516139,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "0e9038d4-2a45-4b30-85f4-f0411d3f4cf9",
+            "createdAt": 1708464255288,
+            "updatedAt": 1708464255288,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"79005657-0000-0200-0000-65d5187f0000\"",
+            "etag": "\"79005657-0000-0200-0000-65d5187f0000\"",
+            "lastOperation": {
+                "started": 1708464255288,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "53154b30-65cd-494f-a4d6-f271d375764b",
+            "createdAt": 1707995587322,
+            "updatedAt": 1707995587322,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"1800f30d-0000-0200-0000-65cdf1c30000\"",
+            "etag": "\"1800f30d-0000-0200-0000-65cdf1c30000\"",
+            "lastOperation": {
+                "started": 1707995587323,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "02f9aaf7-3eab-4f1f-b9aa-e6d1e13702bd",
+            "createdAt": 1706823119378,
+            "updatedAt": 1706823119394,
+            "createdBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-01T16:31:59-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"d402c2c1-0000-0200-0000-65bc0dcf0000\"",
+            "etag": "\"d402c2c1-0000-0200-0000-65bc0dcf0000\"",
+            "lastOperation": {
+                "started": 1706823119378,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "e6e09d5d-6c50-429e-916b-16f4cd687581",
+            "createdAt": 1706822954672,
+            "updatedAt": 1706822954686,
+            "createdBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-01T16:29:14-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"d40298b6-0000-0200-0000-65bc0d2a0000\"",
+            "etag": "\"d40298b6-0000-0200-0000-65bc0d2a0000\"",
+            "lastOperation": {
+                "started": 1706822954672,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "20eda59d-549e-4f44-ba64-46660a38fa21",
+            "createdAt": 1706822872734,
+            "updatedAt": 1706822872748,
+            "createdBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-01T16:27:52-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"d402c5b0-0000-0200-0000-65bc0cd80000\"",
+            "etag": "\"d402c5b0-0000-0200-0000-65bc0cd80000\"",
+            "lastOperation": {
+                "started": 1706822872734,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "6a4a50e0-c05c-4dbd-9a10-60fc46c89771",
+            "createdAt": 1706822800287,
+            "updatedAt": 1706822800303,
+            "createdBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-01T16:26:40-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"d40286ab-0000-0200-0000-65bc0c900000\"",
+            "etag": "\"d40286ab-0000-0200-0000-65bc0c900000\"",
+            "lastOperation": {
+                "started": 1706822800287,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "0dd749e9-f8f0-495a-8806-633b13471243",
+            "createdAt": 1706822590450,
+            "updatedAt": 1706822590467,
+            "createdBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "5E8B1DD06494888B0A495FA2@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-02-01T16:23:10-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": {
+                    "columnDelimiter": ","
+                }
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "params": {
+                "fileName": ""
+            },
+            "version": "\"d4029791-0000-0200-0000-65bc0bbe0000\"",
+            "etag": "\"d4029791-0000-0200-0000-65bc0bbe0000\"",
+            "lastOperation": {
+                "started": 1706822590450,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "49d80b01-c76e-47f6-afbd-a6e2217ff9d9",
+            "createdAt": 1706816998010,
+            "updatedAt": 1706816998010,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"d302561a-0000-0200-0000-65bbf5e60000\"",
+            "etag": "\"d302561a-0000-0200-0000-65bbf5e60000\"",
+            "lastOperation": {
+                "started": 1706816998010,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "8094fdb5-21eb-4c36-a77a-a4117734db4f",
+            "createdAt": 1706816896579,
+            "updatedAt": 1706816896579,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"d3025a11-0000-0200-0000-65bbf5800000\"",
+            "etag": "\"d3025a11-0000-0200-0000-65bbf5800000\"",
+            "lastOperation": {
+                "started": 1706816896579,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "bbe6920f-deb6-4aeb-89c9-d3aaa878cd59",
+            "createdAt": 1706816856045,
+            "updatedAt": 1706816856045,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"d302f60e-0000-0200-0000-65bbf5580000\"",
+            "etag": "\"d302f60e-0000-0200-0000-65bbf5580000\"",
+            "lastOperation": {
+                "started": 1706816856045,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "c7a2833b-4b79-4a30-b5fb-76dd6e3e5fa3",
+            "createdAt": 1706816812074,
+            "updatedAt": 1706816812074,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"d302460c-0000-0200-0000-65bbf52c0000\"",
+            "etag": "\"d302460c-0000-0200-0000-65bbf52c0000\"",
+            "lastOperation": {
+                "started": 1706816812074,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "f1333076-d903-4565-b2ac-4ea00b23f850",
+            "createdAt": 1704898042942,
+            "updatedAt": 1704898043174,
+            "createdBy": "0C7B4BD66553DC8D0A495E77@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "0C7B4BD66553DC8D0A495E77@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2024-01-10T09:47:16-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "594e12e4-33a7-4f50-86fb-e82d60f7d4c8",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "bc7b00d6-623a-4dfc-9fdb-f1240aeadaeb",
+                "version": "1.0"
+            },
+            "params": {
+                "sourceId": "Merkury Data Source",
+                "inletUrl": "https://dcs.adobedc.net/collection/80260bbb1f8c547a2bd6f53afed8cfe6b9b7f49c568b66cb3636d57ec1525866",
+                "inletId": "80260bbb1f8c547a2bd6f53afed8cfe6b9b7f49c568b66cb3636d57ec1525866",
+                "dataType": "xdm",
+                "name": "Merkury Data Source"
+            },
+            "version": "\"780d56a8-0000-0200-0000-659eadfb0000\"",
+            "etag": "\"780d56a8-0000-0200-0000-659eadfb0000\"",
+            "inheritedAttributes": {
+                "baseConnection": {
+                    "id": "594e12e4-33a7-4f50-86fb-e82d60f7d4c8",
+                    "connectionSpec": {
+                        "id": "bc7b00d6-623a-4dfc-9fdb-f1240aeadaeb",
+                        "version": "1.0"
+                    }
+                }
+            },
+            "lastOperation": {
+                "started": 1704898042948,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "a44e268e-f1c3-4c9b-a63e-f768416252a1",
+            "createdAt": 1704811246063,
+            "updatedAt": 1704811246511,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 659d5aa60c769d2c9efa8f3a ",
+            "description": "Streaming Ingestion Source Connection 659d5aa60c769d2c9efa8f3a",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "659d5aa60c769d2c9efa8f3a"
+            },
+            "version": "\"4c0d6265-0000-0200-0000-659d5aee0000\"",
+            "etag": "\"4c0d6265-0000-0200-0000-659d5aee0000\"",
+            "lastOperation": {
+                "started": 1704811246063,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "b682ae8d-ee3c-4078-b495-bd703b4344a0",
+            "createdAt": 1704309580995,
+            "updatedAt": 1704309581148,
+            "createdBy": "0C7B4BD66553DC8D0A495E77@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "0C7B4BD66553DC8D0A495E77@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Merkury Identity Destination",
+            "description": "Testing Merkury Identity Destination service",
+            "baseConnectionId": "f56bc648-9b45-4179-abc6-489b45e1798d",
+            "state": "enabled",
+            "data": {
+                "format": "CSV",
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "8a9c3494-9708-43d7-ae3f-cda01e5030e1",
+                "version": "1.0"
+            },
+            "params": {},
+            "version": "\"950c6c6f-0000-0200-0000-6595b34d0000\"",
+            "etag": "\"950c6c6f-0000-0200-0000-6595b34d0000\"",
+            "inheritedAttributes": {
+                "baseConnection": {
+                    "id": "f56bc648-9b45-4179-abc6-489b45e1798d",
+                    "connectionSpec": {
+                        "id": "8a9c3494-9708-43d7-ae3f-cda01e5030e1",
+                        "version": "1.0"
+                    }
+                }
+            },
+            "lastOperation": {
+                "started": 1704309581001,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "ProfileFragments",
+                "id": "ups"
+            }
+        },
+        {
+            "id": "76449c35-d8b3-4930-8f5d-0f2373efd590",
+            "createdAt": 1702392625217,
+            "updatedAt": 1702392625408,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 6577285c0b857d2c9f1e43a0 ",
+            "description": "Streaming Ingestion Source Connection 6577285c0b857d2c9f1e43a0",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "6577285c0b857d2c9f1e43a0"
+            },
+            "version": "\"a007dde2-0000-0200-0000-657873310000\"",
+            "etag": "\"a007dde2-0000-0200-0000-657873310000\"",
+            "lastOperation": {
+                "started": 1702392625217,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "0d9e85be-b2e9-4de3-b3c8-4c028c140d28",
+            "createdAt": 1702308541805,
+            "updatedAt": 1702308541818,
+            "createdBy": "EE-Gateway-Flow@AdobeID",
+            "updatedBy": "EE-Gateway-Flow@AdobeID",
+            "createdClient": "EE-Gateway-Flow",
+            "updatedClient": "EE-Gateway-Flow",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Source Connection for Merkury Identity",
+            "description": "Source Connection for Merkury Identity",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {
+                "datastreamId": "4bf434ca-35b2-49c8-b8e4-a8508de96d02"
+            },
+            "version": "\"750794b8-0000-0200-0000-65772abd0000\"",
+            "etag": "\"750794b8-0000-0200-0000-65772abd0000\"",
+            "lastOperation": {
+                "started": 1702308541805,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "5bfb7790-d6fc-415b-a9c4-86fa02874b03",
+            "createdAt": 1702069545317,
+            "updatedAt": 1702069545523,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 656e00bb5555c228d3ea61d5 ",
+            "description": "Streaming Ingestion Source Connection 656e00bb5555c228d3ea61d5",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "656e00bb5555c228d3ea61d5"
+            },
+            "version": "\"100763b1-0000-0200-0000-657385290000\"",
+            "etag": "\"100763b1-0000-0200-0000-657385290000\"",
+            "lastOperation": {
+                "started": 1702069545318,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "5435696b-46e0-4a49-a4fd-441f90756eb3",
+            "createdAt": 1701724854004,
+            "updatedAt": 1701724854004,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"7c06d7c7-0000-0200-0000-656e42b60000\"",
+            "etag": "\"7c06d7c7-0000-0200-0000-656e42b60000\"",
+            "lastOperation": {
+                "started": 1701724854004,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "8eeb2c82-5c38-4c7b-a946-18fd39e0953a",
+            "createdAt": 1701710158375,
+            "updatedAt": 1701710158393,
+            "createdBy": "707529DE63B943A30A495FE4@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "707529DE63B943A30A495FE4@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2023-12-04T12:15:48-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "",
+            "state": "enabled",
+            "data": {
+                "format": "delimited",
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "3ec46e56-3939-4cad-9c37-dd1c713c458a",
+                "version": "1.0"
+            },
+            "params": {},
+            "version": "\"760611a6-0000-0200-0000-656e094e0000\"",
+            "etag": "\"760611a6-0000-0200-0000-656e094e0000\"",
+            "lastOperation": {
+                "started": 1701710158375,
+                "updated": 0,
+                "operation": "create"
+            },
+            "typeInfo": {
+                "type": "Datastream",
+                "id": "datastream"
+            }
+        },
+        {
+            "id": "a77a4784-e144-4f25-932d-794356ea4b4f",
+            "createdAt": 1701709441035,
+            "updatedAt": 1701709441361,
+            "createdBy": "707529DE63B943A30A495FE4@6d5329ba63b92bcc495c5d.e",
+            "updatedBy": "707529DE63B943A30A495FE4@6d5329ba63b92bcc495c5d.e",
+            "createdClient": "exc_app",
+            "updatedClient": "exc_app",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "New Source Connection - 2023-12-04T12:03:50-05:00",
+            "description": "Source connection created from the workflow",
+            "baseConnectionId": "76f6d9b8-081a-4e4d-bd72-bedc5e637d91",
+            "state": "enabled",
+            "data": {
+                "format": "json",
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "bc7b00d6-623a-4dfc-9fdb-f1240aeadaeb",
+                "version": "1.0"
+            },
+            "params": {
+                "sourceId": "Merkury Tag Identity",
+                "inletUrl": "https://dcs.adobedc.net/collection/61b9ea3ab31454af699f1eb42aab1765ccebaa6b1695093bf5ea35980ad96301",
+                "inletId": "61b9ea3ab31454af699f1eb42aab1765ccebaa6b1695093bf5ea35980ad96301",
+                "dataType": "raw",
+                "name": "Merkury Tag Identity"
+            },
+            "version": "\"7606284f-0000-0200-0000-656e06810000\"",
+            "etag": "\"7606284f-0000-0200-0000-656e06810000\"",
+            "inheritedAttributes": {
+                "baseConnection": {
+                    "id": "76f6d9b8-081a-4e4d-bd72-bedc5e637d91",
+                    "connectionSpec": {
+                        "id": "bc7b00d6-623a-4dfc-9fdb-f1240aeadaeb",
+                        "version": "1.0"
+                    }
+                }
+            },
+            "lastOperation": {
+                "started": 1701709441043,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "5bb68306-b77a-4159-af49-9aa6c4d4c9f6",
+            "createdAt": 1699264004189,
+            "updatedAt": 1699264004189,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"7e026708-0000-0200-0000-6548b6040000\"",
+            "etag": "\"7e026708-0000-0200-0000-6548b6040000\"",
+            "lastOperation": {
+                "started": 1699264004189,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "0d6ba940-6fd1-4305-a198-d204b2d2f07d",
+            "createdAt": 1697652460993,
+            "updatedAt": 1697652460993,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"36007e39-0000-0200-0000-65301eec0000\"",
+            "etag": "\"36007e39-0000-0200-0000-65301eec0000\"",
+            "lastOperation": {
+                "started": 1697652460993,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "a0619ca5-a107-40c9-b20a-5b6eaa62d3c4",
+            "createdAt": 1697652259316,
+            "updatedAt": 1697652259316,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"3600ef0a-0000-0200-0000-65301e230000\"",
+            "etag": "\"3600ef0a-0000-0200-0000-65301e230000\"",
+            "lastOperation": {
+                "started": 1697652259316,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "14860cc5-f0b3-48e7-82c5-4be074a9329f",
+            "createdAt": 1697652073184,
+            "updatedAt": 1697652073184,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"35006cd5-0000-0200-0000-65301d690000\"",
+            "etag": "\"35006cd5-0000-0200-0000-65301d690000\"",
+            "lastOperation": {
+                "started": 1697652073184,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "6e36f0af-df64-4eca-89a2-8f9859474bb5",
+            "createdAt": 1697652067692,
+            "updatedAt": 1697652067692,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"3500e9d3-0000-0200-0000-65301d630000\"",
+            "etag": "\"3500e9d3-0000-0200-0000-65301d630000\"",
+            "lastOperation": {
+                "started": 1697652067692,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "4c6ef15a-0698-44a4-a81c-f6d845f59b9c",
+            "createdAt": 1697652034917,
+            "updatedAt": 1697652035177,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 65301d3903086028d3348360 ",
+            "description": "Streaming Ingestion Source Connection 65301d3903086028d3348360",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"350009cb-0000-0200-0000-65301d430000\"",
+            "etag": "\"350009cb-0000-0200-0000-65301d430000\"",
+            "lastOperation": {
+                "started": 1697652034917,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "5844a5f0-601e-4f4e-8dcf-cbf2b289fda3",
+            "createdAt": 1697652034815,
+            "updatedAt": 1697652035026,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 65301d3903086028d3348360 ",
+            "description": "Streaming Ingestion Source Connection 65301d3903086028d3348360",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"350006cb-0000-0200-0000-65301d430000\"",
+            "etag": "\"350006cb-0000-0200-0000-65301d430000\"",
+            "lastOperation": {
+                "started": 1697652034815,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "0ce22968-2005-4cc6-baef-21abcc52fa41",
+            "createdAt": 1697652029175,
+            "updatedAt": 1697652029386,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 65301d3903086028d3348360 ",
+            "description": "Streaming Ingestion Source Connection 65301d3903086028d3348360",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "65301d3903086028d3348360"
+            },
+            "version": "\"350079c9-0000-0200-0000-65301d3d0000\"",
+            "etag": "\"350079c9-0000-0200-0000-65301d3d0000\"",
+            "lastOperation": {
+                "started": 1697652029175,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "6ddcb887-46ee-44b2-b9d0-2e46af81deda",
+            "createdAt": 1697652028491,
+            "updatedAt": 1697652028491,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"350035c9-0000-0200-0000-65301d3c0000\"",
+            "etag": "\"350035c9-0000-0200-0000-65301d3c0000\"",
+            "lastOperation": {
+                "started": 1697652028491,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "e333eec7-90d5-403c-937c-5259647cffe6",
+            "createdAt": 1692905024060,
+            "updatedAt": 1692905024268,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 64e7ae1e91ab7828d3094c24 ",
+            "description": "Streaming Ingestion Source Connection 64e7ae1e91ab7828d3094c24",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "64e7ae1e91ab7828d3094c24"
+            },
+            "version": "\"1000ec59-0000-0200-0000-64e7ae400000\"",
+            "etag": "\"1000ec59-0000-0200-0000-64e7ae400000\"",
+            "lastOperation": {
+                "started": 1692905024060,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "5bac415b-fda5-4173-9b93-99e8d85d9bac",
+            "createdAt": 1692897216418,
+            "updatedAt": 1692897216418,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "64e78faf2837a228d3f36584"
+            },
+            "version": "\"10000320-0000-0200-0000-64e78fc00000\"",
+            "etag": "\"10000320-0000-0200-0000-64e78fc00000\"",
+            "lastOperation": {
+                "started": 1692897216418,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "d0951930-5cfa-413e-8ef5-7b023ea99434",
+            "createdAt": 1692897215036,
+            "updatedAt": 1692897215036,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Datalake Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1.0"
+            },
+            "params": {
+                "dataSetId": "64e78faf2837a228d3f36584"
+            },
+            "version": "\"10000220-0000-0200-0000-64e78fbf0000\"",
+            "etag": "\"10000220-0000-0200-0000-64e78fbf0000\"",
+            "lastOperation": {
+                "started": 1692897215036,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "5c01a099-93d4-42fc-8148-8515e814b36c",
+            "createdAt": 1692897202283,
+            "updatedAt": 1692897202519,
+            "createdBy": "acp_core_ups_listener@AdobeID",
+            "updatedBy": "acp_core_ups_listener@AdobeID",
+            "createdClient": "acp_core_ups_listener",
+            "updatedClient": "acp_core_ups_listener",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "Streaming Ingestion Source Connection for dataset 64e78faf2837a228d3f36584 ",
+            "description": "Streaming Ingestion Source Connection 64e78faf2837a228d3f36584",
+            "state": "enabled",
+            "connectionSpec": {
+                "id": "c604ff05-7f1a-43c0-8e18-33bf874cb11c",
+                "version": "1"
+            },
+            "params": {
+                "dataSetId": "64e78faf2837a228d3f36584"
+            },
+            "version": "\"1000da1f-0000-0200-0000-64e78fb20000\"",
+            "etag": "\"1000da1f-0000-0200-0000-64e78fb20000\"",
+            "lastOperation": {
+                "started": 1692897202283,
+                "updated": 0,
+                "operation": "create"
+            }
+        },
+        {
+            "id": "42fef3ca-ce2a-4eca-a859-14138d1ae8a7",
+            "createdAt": 1692897201870,
+            "updatedAt": 1692897201870,
+            "createdBy": "acp_foundation_connectors@AdobeID",
+            "updatedBy": "acp_foundation_connectors@AdobeID",
+            "createdClient": "acp_foundation_connectors",
+            "updatedClient": "acp_foundation_connectors",
+            "sandboxId": "b83bb3c0-64b5-11ea-b49c-1905b599aacb",
+            "sandboxName": "prod",
+            "imsOrgId": "DB5448F45E66075A0A495CCA@AdobeOrg",
+            "name": "File Upload Source Connection",
+            "state": "enabled",
+            "data": {
+                "schema": null,
+                "properties": null
+            },
+            "connectionSpec": {
+                "id": "f73b9b4e-fcce-45b5-b44b-da130413573d",
+                "version": "1.0"
+            },
+            "version": "\"1000d81f-0000-0200-0000-64e78fb10000\"",
+            "etag": "\"1000d81f-0000-0200-0000-64e78fb10000\"",
+            "lastOperation": {
+                "started": 1692897201870,
+                "updated": 0,
+                "operation": "create"
+            }
+        }
+    ],
+    "_links": {
+        "next": {
+            "href": "/sourceConnections?continuationToken=eyJjb21wb3NpdGVUb2tlbiI6IntcInRva2VuXCI6XCIrUklEOn4yRUIrQUxMdlVFSzBKejRBQUFBQUNBPT0jUlQ6MiNUUkM6MjAwI1JURDpOU25YZGs0MGFDaWJiK1UvT0NPWUJNSjNrd3NuUHlZPSNJU1Y6MiNJRU86NjU1NTEjUUNGOjhcIixcInJhbmdlXCI6XCJ7XFxcIm1pblxcXCI6XFxcIjA1QzFERkZGRkZGRkZDXFxcIixcXFwibWF4XFxcIjpcXFwiMDVDMUU3NDVDRDcxNzhcXFwiLFxcXCJpc01pbkluY2x1c2l2ZVxcXCI6dHJ1ZSxcXFwiaXNNYXhJbmNsdXNpdmVcXFwiOmZhbHNlfVwifSIsIm9yZGVyQnlJdGVtcyI6W3sicHJvcGVydHlCYWciOnsiaXRlbSI6MTY4OTM2NDM3OTIyMH0sIml0ZW0iOjE2ODkzNjQzNzkyMjAsIm1hcCI6eyJpdGVtIjoxNjg5MzY0Mzc5MjIwfX1dLCJyaWQiOiIyRUIrQUxMdlVFTGxrMEVBQUFBQUFnPT0iLCJpbmNsdXNpdmUiOnRydWV9"
+        }
+    }
+}
